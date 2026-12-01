@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-01</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .info-banner {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 10px;
+      background: #2a0a0a;
+      border: 1px solid #7f1d1d;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: #fca5a5;
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .stars {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-left: auto;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .stars { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-01</h1>
+<div class="meta">
+  取得日: 2026-12-01 09:00 JST ／ 対象期間: 2026-11-29〜12-01 ／
+  ソース: Claude Code changelog (code.claude.com), Anthropic Blog, GitHub Trending, WebSearch (AI automation / 個人開発)<br>
+  <span class="info-banner">⚠️ URGENT: Claude Design (claude.ai/design) が 12/14 閉鎖。使っているなら今日代替を確認すること。</span>
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">3件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.333: REVIEW.md でコードレビュールール自動読み込み + 単一Agentストップ
+    </a>
+  </div>
+  <div class="card-desc">
+    v2.1.333（2026-11-30）の主要追加機能。<br>
+    ① <strong>REVIEW.md サポート</strong>: リポジトリ root に <code>REVIEW.md</code> を置くだけで、
+    <code>/code-review</code> 実行時にそのルールを自動で読み込む。チームの review 規約をファイルに書いて
+    一元管理できるようになった。<br>
+    ② <strong>単一 Workflow Agent ストップ</strong>: Workflow 実行中に特定の 1 Agent だけを止めて、
+    他の Agent は走らせ続けられる。並列タスクの途中キャンセルが格段にやりやすくなった。<br>
+    ③ <strong>Spend-limit エラーコード</strong>: 429 レスポンスに <code>spend_limit_reached</code>
+    が入るようになり、エラーハンドリングがしやすくなった。
+  </div>
+  <div class="card-verdict">
+    効率厨: REVIEW.md はリポジトリに置くだけで即効く。masatoman.net / portfolio の各リポジトリに
+    1 本作っておくと /code-review の一貫性が上がる。Workflow を使っている場合は
+    単一ストップ機能を今日の Workflow 設計に組み込む価値あり。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.333: VSCode 新パネル <code>newLook</code> + held messages に Deny/Deliver ボタン
+    </a>
+  </div>
+  <div class="card-desc">
+    同 v2.1.333 の VSCode 拡張アップデート。<br>
+    ① <code>claudeCode.newLook: true</code> を VSCode settings.json に追加→リロードで新パネル UI を試せる。<br>
+    ② 他セッションから届いた held messages に <strong>Deny / Deliver / Always deliver</strong>
+    の 3 ボタンが追加。複数セッション間でのメッセージ管理が VSCode 上で完結できる。<br>
+    あわせて SDK セッションでホストが消えたとき、バックグラウンドコマンド・Monitor・Wakeup が
+    自動でクリーンアップされるようになった（<code>CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0</code> でオプトアウト可）。
+  </div>
+  <div class="card-verdict">
+    効率厨: VSCode で Claude Code を使っているなら <code>newLook</code> を今日試せる。
+    SDK で scheduled task / background agent を組んでいる場合はセッション終了後の
+    クリーンアップ挙動が変わる点を確認しておくこと（特に Wakeup を使っている場合）。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://claude.com/blog/projects-redesigned" target="_blank" rel="noopener">
+      Claude Projects redesigned beta が Team &amp; Enterprise プランに開始（2026-11-30）
+    </a>
+  </div>
+  <div class="card-desc">
+    9/17 に Pro/Max 向けに始まった新 Projects beta が、2026-11-30 より Team / Enterprise プランにも
+    展開開始。新 Projects は「フォルダ」から「goal-driven workspace」へと再設計されており、
+    スレッドが並列で動き shared memory で状態を共有する。
+    設定可能な項目: cloud 環境 / connectors / plugins / instructions / model / 使用量確認。
+    スマホからリモートで監視・指示も可能。ローカル実行は近日対応予定。
+  </div>
+  <div class="card-verdict">
+    効率厨: Max プランなら既に使える可能性が高い。
+    claude.ai を開いて Projects タブを確認するだけ。
+    portfolio の「6 経路並列ヒアリング」や masatoman.net の記事サイクル管理など、
+    長期目標を持つタスクと相性がよく、今日確認する価値あり。
+  </div>
+  <a class="card-link" href="https://claude.com/blog/projects-redesigned" target="_blank" rel="noopener">claude.com/blog/projects-redesigned ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-row">該当なし（今日のフィードに有料新製品の確認情報なし）</p>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">1件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">
+      mjmirza/app-store-compliance — App Store / Google Play 審査拒否対策 AI coding skill
+    </a>
+    <span class="stars">⭐ 9,771 (+538 today)</span>
+  </div>
+  <div class="card-desc">
+    App Store と Google Play の審査拒否を防ぐ playbook と、事前チェック用の AI coding agent スキルを
+    同梱したリポジトリ。GitHub Trending で本日急浮上（+538）。
+    言語: Shell。審査基準の変化に合わせて更新されているようで、直近も更新あり。
+  </div>
+  <div class="card-verdict">
+    効率厨: masatoman の今の軸（B2B 工務店向け Web ツール）とは直接関係が薄い。
+    将来 iOS / Android アプリを出す計画が具体化したら参照価値が出る。今は★だけ付けて保留。
+  </div>
+  <a class="card-link" href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">github.com/mjmirza/app-store-compliance ↗</a>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">2件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      ⚠️ Claude Design (claude.ai/design) が 2026-12-14 で閉鎖 — 今日代替を確認すること
+    </a>
+  </div>
+  <div class="card-desc">
+    Standalone の Claude Design（claude.ai/design）が 12/14 で終了。
+    <code>/design-sync</code> と <code>/design-login</code> にも告知バナーが表示されている。
+    デザイン生成は Figma MCP / Canva MCP などへの移行を想定している模様。
+  </div>
+  <div class="card-verdict">
+    効率厨: 罠というより「締め切りがある廃止」。
+    claude.ai/design を使っているなら今日中に保存・エクスポートを確認する。
+    workflow や skill で /design-sync を呼んでいる場合は 12/14 までに代替ルートへの切り替えが必須。
+    対応を先延ばしにすると 12/14 以降に突然壊れる。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.333: <code>--allowedTools</code> パース変更 — 既存スクリプト・CI 設定に影響あり
+    </a>
+  </div>
+  <div class="card-desc">
+    v2.1.333 の変更: <code>--allowedTools</code>（エイリアス <code>--tools</code>）に複数の値として渡すと
+    起動を止めるケースが生じるようになった。
+    正しい書き方は <strong>1 つの値にカンマ区切りで渡す</strong>:
+    <code>claude --allowedTools "Read,Edit,Write"</code><br>
+    同様に <code>--disallowedTools</code> / <code>--tools</code> でも同じルールが適用される。
+  </div>
+  <div class="card-verdict">
+    効率厨: CI スクリプト・Makefile・shell hook などで <code>--allowedTools</code> を複数引数で渡していると
+    今日以降サイレントに壊れる。<code>grep -r -- '--allowedTools\|--tools' .claude/ scripts/ Makefile</code>
+    を今日実行してチェックするのが確実。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong>
+  obsidian.md/changelog — ネットワークポリシーでドメイン未許可（ENOTFOUND）。
+  github.com/anthropics/claude-code/releases — changelog へリダイレクト済みのため同内容で代替。
+</div>
+
+</body>
+</html>
