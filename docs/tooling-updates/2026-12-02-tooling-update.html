@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-02</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .info-banner {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 10px;
+      background: #2a0a0a;
+      border: 1px solid #7f1d1d;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: #fca5a5;
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .stars {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-left: auto;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .stars { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-02</h1>
+<div class="meta">
+  取得日: 2026-12-02 09:00 JST ／ 対象期間: 2026-11-30〜12-02 ／
+  ソース: Claude Code changelog (code.claude.com), Anthropic Blog, GitHub Trending, WebSearch (AI automation / 個人開発)<br>
+  <span class="info-banner">⚠️ REMIND: Claude Design (claude.ai/design) が 12/14 閉鎖。まだ対応していなければ今日エクスポート確認。</span>
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">3件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.334: web版でスケジュールタスク設定が可能に + フォルダ単位 REVIEW.md 対応
+    </a>
+  </div>
+  <div class="card-desc">
+    v2.1.334（2026-12-01）の主要変更点。<br>
+    ① <strong>Claude Code on the web: Scheduled tasks</strong>: 1回実行・cron 指定の2モードでスケジュールタスクを
+    web UI から直接設定できるようになった。ローカル環境なしでも自動化ループが組める。<br>
+    ② <strong>/code-review REVIEW.md がフォルダ単位に対応</strong>: ルートだけでなくサブディレクトリの
+    <code>REVIEW.md</code> も自動読み込み。monorepo や複数パッケージ構成で規約を分けて管理できる。<br>
+    ③ <strong>/model サーチボックス</strong>: 登録モデルが25件を超えると名前/IDで絞り込める検索ボックスが出現。<br>
+    ④ <strong>自動圧縮しきい値が ~400K に変更</strong>: ほとんどの最新 1M モデルで既定値が変わった。
+    長いコンテキストを多用するルーティンは動作が変わる可能性があるので確認を。
+  </div>
+  <div class="card-verdict">
+    効率厨: web版スケジュールタスクはこの tooling-watch ルーティン自体の設定見直しに直結する。
+    今の cron 設定が web UI から管理できるか確認する価値あり。
+    REVIEW.md のフォルダ対応は portfolio/masatoman.net を別ディレクトリで管理している場合に即効く。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">
+      cathrynlavery/diagram-design — Claude Code 向け図表デザインスキル（HTML+SVG 出力）
+    </a>
+    <span class="stars">⭐ 77,153</span>
+  </div>
+  <div class="card-desc">
+    Claude Code などの AI コーディングツール向けの図表デザインスキル。
+    インストールするだけで HTML + SVG の美しい図表・アーキテクチャ図を生成できる。
+    GitHub Trending で本日急上昇中（2026-12-02）。
+    README に「スキルとして配布」と明記されており、<code>/add-skill</code> または
+    Claude Code の skill 設定で取り込む形式と思われる。
+  </div>
+  <div class="card-verdict">
+    効率厨: masatoman.net の「AIに業務を任せる設計の実験ログ」記事でシステム構成図を貼ることが多い。
+    手動で drawio を触る時間をこのスキル1本で削れるなら今日試す価値がある。
+    Artifact skill の artifact-diagramming と組み合わせると記事内図表が一段上がる。
+  </div>
+  <a class="card-link" href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">github.com/cathrynlavery/diagram-design ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">
+      mvanhorn/last30days-skill — Reddit/X/YouTube/HN 横断調査スキル（要約生成付き）
+    </a>
+    <span class="stars">⭐ 78,924</span>
+  </div>
+  <div class="card-desc">
+    Reddit、X（旧 Twitter）、YouTube、Hacker News を横断して直近30日の情報を収集・要約する
+    AI エージェントスキル。GitHub Trending で本日急上昇。
+    tooling-watch エージェントの WebSearch 補完として、あるいは masatoman.net の
+    ネタ収集フローに組み込む形で使える構成。
+  </div>
+  <div class="card-verdict">
+    効率厨: この tooling-watch が行っている「WebSearch で補完」のステップをスキル1本に置き換えられるか
+    検証する価値がある。特に「AI コーディングまわりの直近30日トレンド」収集に使えばフィード品質が上がる。
+    README を読んで動作確認が先だが、使えれば即採用候補。
+  </div>
+  <a class="card-link" href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">github.com/mvanhorn/last30days-skill ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-row">該当なし（今日のフィードに有料新製品の確認情報なし）</p>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">4件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">
+      HKUDS/CLI-Anything — あらゆる CLI ツールをエージェント操作可能にする汎用ラッパー
+    </a>
+    <span class="stars">⭐ 69,416</span>
+  </div>
+  <div class="card-desc">
+    MCP サーバーや API がないツールでも、CLI さえあればエージェントが操作できるようにする汎用ラッパー。
+    今日の GitHub Trending で急浮上。
+    Claude Code がまだ対応していない CLI ツールをエージェント化する用途が想定される。
+  </div>
+  <div class="card-verdict">
+    効率厨: 面白い発想だが、今の masatoman の運用で「CLI しかなくて困っている外部ツール」が思い当たらない限り
+    急いで入れる理由はない。将来 CLI ツールをエージェントから叩きたい場面が出たら最初に調べるリポジトリ候補。
+  </div>
+  <a class="card-link" href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">github.com/HKUDS/CLI-Anything ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
+      obra/superpowers — エージェント向けスキルフレームワーク兼ソフトウェア開発手法
+    </a>
+    <span class="stars">⭐ 330,562</span>
+  </div>
+  <div class="card-desc">
+    ソフトウェア開発のベストプラクティスをエージェントスキルとして配布するフレームワーク。
+    スター数が突出して多く、AI コーディング界隈で広く参照されている模様。
+    GitHub Trending で本日再浮上。
+  </div>
+  <div class="card-verdict">
+    効率厨: 規模が大きすぎて「今日から使う」ハードルが高い。
+    まずトップページの概要だけ読んで、既存の CLAUDE.md / skill 設計に流用できる考え方がないか確認するくらいで十分。
+    今すぐ全部取り込む必要はない。
+  </div>
+  <a class="card-link" href="https://github.com/obra/superpowers" target="_blank" rel="noopener">github.com/obra/superpowers ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">
+      cursor/plugins — Cursor 2.5 プラグイン仕様と公式プラグイン集
+    </a>
+    <span class="stars">⭐ 20,846</span>
+  </div>
+  <div class="card-desc">
+    Cursor 2.5 で追加されたプラグイン機能の仕様リポジトリ。
+    MCP サーバー・スキル・サブエージェント・ルール・フックをバンドルして配布できる形式で、
+    Stripe / Linear / Figma などの公式プラグインが30件以上公開済み。
+    GitHub Trending で本日急浮上。
+  </div>
+  <div class="card-verdict">
+    効率厨: Claude Code 中心の運用なら今すぐ Cursor に乗り換える理由はない。
+    ただしプラグイン仕様（MCP + スキル + フックのバンドル）はClaude Code の skill 設計の参考になる。
+    仕様書として一読しておく価値はある。
+  </div>
+  <a class="card-link" href="https://github.com/cursor/plugins" target="_blank" rel="noopener">github.com/cursor/plugins ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">
+      google-labs-code/stitch-skills — Google Stitch MCP サーバー向けスキルライブラリ
+    </a>
+    <span class="stars">⭐ 15,269</span>
+  </div>
+  <div class="card-desc">
+    Google の Stitch MCP サーバー向けエージェントスキルのライブラリ集。
+    GitHub Trending で本日浮上。Stitch は Google の MCP 連携フレームワーク。
+  </div>
+  <div class="card-verdict">
+    効率厨: Stitch を使っていなければ今は完全に不要。
+    Google Workspace MCP（Gmail / Drive / Calendar）を使っている場合のみ将来的に有用になる可能性がある。
+    今はスター数だけ記録して保留。
+  </div>
+  <a class="card-link" href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">github.com/google-labs-code/stitch-skills ↗</a>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">1件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">
+      elementalsouls/Claude-BugHunter — バグハンティング・外部レッドチーム向け Claude Code スキルバンドル
+    </a>
+    <span class="stars">⭐ 31,718</span>
+  </div>
+  <div class="card-desc">
+    外部バグバウンティ・レッドチーム作業向けに特化した Claude Code スキルバンドル。
+    GitHub Trending で本日急浮上。セキュリティ研究・侵入テスト文脈での使用が想定されている。
+  </div>
+  <div class="card-verdict">
+    効率厨: 通常の開発フローには入れない方がいい。
+    スコープが「外部への攻撃的調査」に特化しており、個人開発の生産性向上とは方向性が全く違う。
+    セキュリティ強化なら /security-review スキルで十分で、このバンドルを入れることでの誤爆リスクの方が高い。
+  </div>
+  <a class="card-link" href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">github.com/elementalsouls/Claude-BugHunter ↗</a>
+</div>
+
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong>
+  obsidian.md/changelog — ネットワークポリシーでドメイン未許可（ENOTFOUND）。
+  github.com/anthropics/claude-code/releases — 503 Service Unavailable（changelog で代替）。
+</div>
+
+</body>
+</html>
