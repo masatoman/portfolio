@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-03</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .info-banner {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 10px;
+      background: #2a0a0a;
+      border: 1px solid #7f1d1d;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: #fca5a5;
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .stars {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-left: auto;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .stars { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-03</h1>
+<div class="meta">
+  取得日: 2026-12-03 09:00 JST ／ 対象期間: 2026-12-01〜12-03 ／
+  ソース: Claude Code changelog (raw GitHub), Anthropic Blog, GitHub Trending, WebSearch (AI automation / 個人開発 / AI coding tools)<br>
+  <span class="info-banner">⚠️ REMIND: Claude Design (claude.ai/design) が 12/14 閉鎖。まだ対応していなければ今日エクスポート確認。</span>
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">1件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">
+      firecrawl/firecrawl — MCP server 付き AI エージェント向け Web データ収集インフラ
+    </a>
+    <span class="stars">⭐ 215,394 (+839 本日)</span>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日急上昇（2026-12-03）。
+    AI エージェントが Web のデータを取得・構造化するためのインフラ。
+    MCP server として Claude Code に接続でき、WebFetch では取れない動的サイトや
+    ページネーションを含む情報を LLM 向けにクリーンな形で返せる。<br>
+    この tooling-watch A feed が使っている WebFetch の代替・補強として機能する構成。
+    公式 MCP server ドキュメントあり。
+  </div>
+  <div class="card-verdict">
+    効率厨: 今の tooling-watch が WebFetch で拾えていないソース（Obsidian changelog、
+    GitHub releases の一部）をこの MCP server 経由で補える可能性がある。
+    今週 MCP 設定に追加して A feed のソース拡充を試すのが最短の使い方。
+  </div>
+  <a class="card-link" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">github.com/firecrawl/firecrawl ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-row">該当なし（今日のフィードに有料新製品の確認情報なし）</p>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">4件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">
+      zhouxiaoka/autoclip — ローカルファースト AI 動画→短尺クリップ変換（MCP server 付き）
+    </a>
+    <span class="stars">⭐ 20,962 (+790 本日)</span>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日急上昇。長尺動画を AI が解析し、シーンを切り出して
+    SNS 向けの短尺クリップを生成するローカルツール。
+    MCP server が同梱されており、Claude Code からエージェントとして操作できる。
+    完全ローカル処理のため外部サービスへの動画アップロード不要。
+  </div>
+  <div class="card-verdict">
+    効率厨: 現在の masatoman.net は記事中心で動画コンテンツは未着手。
+    将来「実験ログを動画で見せる」路線に進む時の第一候補として把握しておく。
+    MCP server 付きは Claude Code との連携コストが低いため、動画着手時に即採用できる。
+  </div>
+  <a class="card-link" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">github.com/zhouxiaoka/autoclip ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">
+      Tracer-Cloud/opensre — オープンソース CI/CD 信頼性エージェント
+    </a>
+    <span class="stars">⭐ 17,593 (+302 本日)</span>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日急上昇。CI/CD パイプラインの安定性を監視・修復する
+    オープンソースエージェント。
+    デプロイ失敗の根本原因分析、自動リトライ、アラート抑制を自律的に行う。
+    個人開発の Vercel + GitHub Actions 構成でも組み込める可能性あり。
+  </div>
+  <div class="card-verdict">
+    効率厨: portfolio (Vercel) の自動デプロイが失敗した時に手動確認しているなら、
+    このエージェントが通知前に自己修復を試みる構成にできる。
+    ただし現状の Vercel 構成は安定しているため優先度は低め。
+    CI/CD を本格化させる段階（MRR スケールフェーズ）になったら再評価。
+  </div>
+  <a class="card-link" href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">github.com/Tracer-Cloud/opensre ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    Amazon Ergo — Amazon 初のオープンウェイト 1.1T パラメータ LLM（12/1 発表）
+  </div>
+  <div class="card-desc">
+    Amazon が 2026-12-01 に発表。ソフトウェアエンジニアリングとエージェントタスクに
+    特化した 1.1 兆パラメータのオープンウェイトモデル。
+    オープンウェイトのため研究・実験目的での利用が可能で、Amazon モデルとしては
+    初の完全公開重みを含む形式とされる（aggregator 情報のため公式確認推奨）。
+  </div>
+  <div class="card-verdict">
+    効率厨: 1.1T パラメータのためローカル実行は現実的でない（VRAM 要件が膨大）。
+    ただし Amazon Bedrock 経由で API 提供が始まれば「Claude 以外の LLM での比較実験」
+    として記事ネタになる。公式 API 開始を確認してから検討。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    Kiro — UserPromptSubmit Hook でモデル到達前にプロンプトを止める機能追加
+  </div>
+  <div class="card-desc">
+    AWS の AI コーディングツール Kiro が新機能を追加。
+    UserPromptSubmit Hook でプロンプトをモデルに送る前に止められるようになった。
+    また MCP server が提供する skills に対応し、Claude Code の Skills/Hooks と
+    同一の仕様系統を採用する方向に収束しつつある。
+    aggregator サイト情報のため公式ドキュメントでの確認推奨。
+  </div>
+  <div class="card-verdict">
+    効率厨: 競合ツールが Claude Code と同じ Hooks 仕様を採用し始めているのは、
+    エコシステムが標準化に向かっているサイン。
+    masatoman.net の「AIに業務を任せる設計の実験ログ」で
+    「Hook 標準化の流れ」を記事にする素材として記録しておく価値あり。
+    今すぐ設定変更は不要。
+  </div>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">2件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    opencode v2.4.3 — デスクトップ自動化コントロール + 11 新テーマ メジャーアップデート
+  </div>
+  <div class="card-desc">
+    AI コーディングツール opencode が v2.4.3 でデスクトップ自動化機能と
+    大量のテーマを追加。Claude Code と機能が大幅に重複している。
+  </div>
+  <div class="card-verdict">
+    効率厨: Claude Code (MAX プラン定額) から乗り換えるコストに対して得るものがない。
+    Claude Code のエコシステム（Skills、Hooks、MCP、Artifact）に深く依存している状態では
+    移行コストは実質ゼロではない。機能比較記事を書く場合の参考資料止まり。
+  </div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    GitHub Copilot for JetBrains — Automation in preview（スケジュールタスク）
+  </div>
+  <div class="card-desc">
+    GitHub Copilot の JetBrains プラグインが定期スケジュールタスクの自動化機能を
+    プレビューとして追加（2026-11-30）。
+    Claude Code の scheduled tasks と機能的に類似。
+  </div>
+  <div class="card-verdict">
+    効率厨: JetBrains IDE 専用のため VS Code + Claude Code 環境には無関係。
+    JetBrains を使っていない限り検討不要。競合動向の把握程度に留める。
+  </div>
+</div>
+
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong>
+  Obsidian changelog (obsidian.md/changelog/) — WebFetch で内容取得できず (リダイレクト先が未解決)。
+  github.com/anthropics/claude-code/releases — 直接 HTML 取得できず (raw CHANGELOG.md で代替)。
+  releasebot.io — ネットワークアクセス拒否 (セッションのネットワーク設定で許可が必要)。
+</div>
+
+</body>
+</html>
