@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-04</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .tag-new { background: rgba(34,197,94,.2); color: var(--green); }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-04</h1>
+<div class="meta">
+  取得日: 2026-12-04 09:00 JST ／ 対象期間: 2026-12-03〜12-04 ／
+  ソース: Claude Code release notes (docs.claude.com), Anthropic News, GitHub Trending, Product Hunt (WebSearch), WebSearch (AI automation / 個人開発)
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">2件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://docs.claude.com/en/release-notes/claude-code" target="_blank" rel="noopener">
+      Claude Code 2.1.336 — 大ファイル編集フリーズ &amp; MCP 25秒遅延を修正
+    </a>
+    <span class="tag tag-new">本日</span>
+  </div>
+  <div class="card-desc">
+    今日リリース（2026-12-04）。毎日の作業で起きていた大きなファイルへの編集時フリーズと、
+    MCPツール呼び出しで25秒ブロックされるバグが両方修正された。
+    加えて Enterprise Admin Console へのフック・ステータスライン設定、
+    worktree 終了時のハング修正、Windows でのプロセス残存修正も含む。
+  </div>
+  <div class="card-verdict">
+    効率厨: 今すぐ <code>npm update -g @anthropic-ai/claude-code</code> 一発でフリーズとMCP遅延の両方から解放される。
+    後回し理由ゼロ。
+  </div>
+  <a class="card-link" href="https://docs.claude.com/en/release-notes/claude-code" target="_blank" rel="noopener">docs.claude.com/en/release-notes/claude-code ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://docs.claude.com/en/release-notes/claude-code" target="_blank" rel="noopener">
+      Claude Code 2.1.335 — ターミナルから <code>claude mcp add --web</code> + Interrupt フック追加
+    </a>
+  </div>
+  <div class="card-desc">
+    2026-12-03 リリース（本 feed 未収録）。
+    <code>claude mcp add --web</code> コマンドでリモート MCP サーバーをブラウザを開かずターミナルだけで追加できるようになった。
+    タブ補完が <code>/model</code>・<code>/effort</code>・<code>/mcp</code> 等にも拡張。
+    <code>Interrupt</code> フックイベント（ターンが中断されたタイミングで発火）も新設。
+    ファイルパスをクリックするとチャット横にプレビュー表示。
+  </div>
+  <div class="card-verdict">
+    効率厨: MCP サーバー追加の手間が URL 一本に減るのは地味に効く。
+    tooling-watch の MCP 連携整備で今日そのまま使える。
+    Interrupt フックは「ユーザーが止めた後に後片付けする自動化」に応用できる。
+  </div>
+  <a class="card-link" href="https://docs.claude.com/en/release-notes/claude-code" target="_blank" rel="noopener">docs.claude.com/en/release-notes/claude-code ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-row">該当なし（今日の新着で課金価値が明確なものなし）</p>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://www.producthunt.com/posts/friday-6" target="_blank" rel="noopener">
+      Friday (OSS) — AI が書いて別の AI がレビューする自動デュアルエージェントフロー
+    </a>
+    <span class="tag tag-new">PH 本日</span>
+  </div>
+  <div class="card-desc">
+    Product Hunt 2026-12-04 ローンチ。セルフホスト型OSS。
+    一方の AI がコードを書き、もう一方の AI が自動でコードレビューする構成。
+    Claude Code 単体でも代替可能な構成だが、パイプライン設計の参考にはなる。
+  </div>
+  <div class="card-verdict">
+    効率厨: 記事生成→自動校正に転用できるか要検討。
+    セルフホストが必要で今すぐ運用に乗せるコストが高い。将来の自動化設計の参考として温存。
+  </div>
+  <a class="card-link" href="https://www.producthunt.com/posts/friday-6" target="_blank" rel="noopener">producthunt.com/posts/friday-6 ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://www.producthunt.com/posts/rystic" target="_blank" rel="noopener">
+      Rystic — エージェントテスト用リアル API シミュレーター
+    </a>
+    <span class="tag tag-new">PH 本日</span>
+  </div>
+  <div class="card-desc">
+    Product Hunt 2026-12-04 ローンチ。
+    AI エージェントが呼び出す外部 API をリアルにシミュレートし、
+    本番環境なしで結合テストが書けるツール。
+    ヒアリング用デモアプリの品質確認に将来使えそう。
+  </div>
+  <div class="card-verdict">
+    効率厨: MVP 前の今フル活用する場面は薄い。
+    外部 API 連携が増えたフェーズ（MRR 判定後）で再評価。
+  </div>
+  <a class="card-link" href="https://www.producthunt.com/posts/rystic" target="_blank" rel="noopener">producthunt.com/posts/rystic ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://www.producthunt.com/posts/phanera" target="_blank" rel="noopener">
+      Phanera — AI ペルソナがサイトのユーザビリティテストを自動実行
+    </a>
+    <span class="tag tag-new">PH 本日</span>
+  </div>
+  <div class="card-desc">
+    Product Hunt 2026-12-04 ローンチ。
+    複数の AI ペルソナが Web サイトを操作し、ユーザビリティ上の問題点を自動でレポートする。
+    ihara-frontend.com のデモページ改善に将来使えるが、今はデモ自体が先。
+  </div>
+  <div class="card-verdict">
+    効率厨: 工務店向けデモ 8 本が出揃ったタイミングで導入判断。
+    今入れても評価対象のUIが少なすぎて効果が薄い。
+  </div>
+  <a class="card-link" href="https://www.producthunt.com/posts/phanera" target="_blank" rel="noopener">producthunt.com/posts/phanera ↗</a>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">2件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    Amazon Ergo — 400 tokens/秒の自己ホスト型オープンウェイトコーディングモデル
+  </div>
+  <div class="card-desc">
+    Product Hunt 2026-12-04 ローンチ。
+    無料で自己ホストでき 400 tokens/秒のコード生成速度を謳う。
+    スペックは魅力的だが、自己ホストにはGPUインフラが必要で固定コストが発生する。
+  </div>
+  <div class="card-verdict">
+    効率厨: MAX プラン定額運用中に追加コスト・インフラ管理を引き受ける理由はゼロ。
+    今のスタック変更コストに見合わない。スルー確定。
+  </div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://zapier.com/blog/next-gen-zaps/" target="_blank" rel="noopener">
+      Next Gen Zaps by Zapier — エージェントがワークフローを自動構築
+    </a>
+  </div>
+  <div class="card-desc">
+    Product Hunt 2026-12-04 ローンチ。
+    AI エージェントが意図を読み取り Zapier ワークフロー（Zap）を自動生成する機能。
+    Claude Code Skill ですでに同等の自動化を実現できるうえ、
+    Zapier の追加サブスクリプション料金が発生する。
+  </div>
+  <div class="card-verdict">
+    効率厨: Claude Code Skills でカバー済みの範囲に Zapier の月額を重ねるのはただのコスト増。
+    既存スタックへのロックインリスクもある。スルー確定。
+  </div>
+  <a class="card-link" href="https://zapier.com/blog/next-gen-zaps/" target="_blank" rel="noopener">zapier.com/blog/next-gen-zaps/ ↗</a>
+</div>
+
+<!-- ===== 取得失敗ソース ===== -->
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong>
+  Obsidian changelog (obsidian.md) — ネットワークポリシーでDNS解決不可。毎回の制限のため記録のみ。
+</div>
+
+</body>
+</html>
