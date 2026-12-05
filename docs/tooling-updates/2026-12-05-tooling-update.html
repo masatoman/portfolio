@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-05</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .tag-new { background: rgba(34,197,94,.2); color: var(--green); }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-05</h1>
+<div class="meta">
+  取得日: 2026-12-05 09:00 JST ／ 対象期間: 2026-12-04〜12-05 ／
+  ソース: Claude Code changelog (code.claude.com), Anthropic News, GitHub Trending, WebSearch (AI automation / 個人開発) ／
+  重複除去: 直近3日分 (12-02〜12-04) を参照、cursor/plugins は12-02収録済みで除外
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">2件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.337 — <code>/plugin install</code> でターミナル1行からプラグイン追加、Background skills 対応
+    </a>
+    <span class="tag tag-new">本日</span>
+  </div>
+  <div class="card-desc">
+    2026-12-04 リリース（前回 09:00 JST feed 以降）。
+    <code>/plugin install &lt;git address&gt;</code> コマンドで GitHub URL や owner/repo 形式からプラグインを即時インストール可能になった。
+    スキルをバックグラウンドに送る Background skills（Desktop / cloud / Remote Control 対応）も追加。
+    <code>claude -p</code> がチェック不能なアクションで exit code 1 を返すようになり、シェルスクリプトとの連携がより堅牢に。
+    ほか <code>/diff</code> の「No diff content」バグ修正、<code>--allowedTools</code> の起動停止バグ修正を含む。
+  </div>
+  <div class="card-verdict">
+    効率厨: <code>npm update -g @anthropic-ai/claude-code</code> 一発で入る。
+    daily routine や tooling-watch エージェントのプラグイン管理が CLI だけで完結する。
+    Background skills は長時間スキルを走らせながら別作業できる場面で今日から使える。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">
+      ChromeDevTools/chrome-devtools-mcp — Chrome DevTools をコーディングエージェントの MCP として公式提供
+    </a>
+    <span class="tag tag-new">本日急上昇</span>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日急上昇（60,597 stars、本日 +158）。
+    Chrome DevTools チームが公式メンテナンスする MCP サーバー。
+    Claude Code に追加することでコーディングエージェントがブラウザの DOM 検査・コンソール実行・ネットワークトレースを直接操作できる。
+    自前で Playwright や Puppeteer を書かずにブラウザデバッグをエージェントに委譲できる。
+  </div>
+  <div class="card-verdict">
+    効率厨: <code>claude mcp add chrome-devtools</code> 相当で追加して、
+    demo-gallery や local-business デモの UI バグを「このボタンが押せない」と伝えるだけでエージェントが DevTools を開いて調べる運用ができる。
+    今日試す価値がある。
+  </div>
+  <a class="card-link" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">github.com/ChromeDevTools/chrome-devtools-mcp ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-row">該当なし（今日の新着で課金価値が明確なものなし）</p>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">
+      mattpocock/skills — エンジニア向け AI コーディングエージェントスキル集（本日急上昇 694 stars）
+    </a>
+    <span class="tag tag-new">本日急上昇</span>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日 1位（339,516 stars、本日 +694）。
+    Matt Pocock が自分のエージェント設定から切り出した再利用可能スキル集。
+    <code>/grill-me</code>（作業前インタビュー）・<code>/tdd</code>（テスト駆動開発ガイド）・<code>/to-prd</code>（会話を PRD 化して GitHub Issue 投入）・<code>/to-issues</code>（プランを個別 Issue に分解）など。
+    <code>npx skills@latest add mattpocock/skills</code> でインストールできる。
+  </div>
+  <div class="card-verdict">
+    効率厨: <code>/to-prd</code> と <code>/to-issues</code> は軸 B のヒアリング設計を Issue 化する運用に転用できそう。
+    ただし既存 Skills 体制と重複するスキルが多い可能性があるため、全部入れる前に中身を確認してから取捨選択する。
+  </div>
+  <a class="card-link" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">github.com/mattpocock/skills ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener">
+      andrewyng/openworker — Andrew Ng 作ローカル優先デスクトップ AI エージェント（BYOK・MCP 対応・MIT）
+    </a>
+    <span class="tag tag-new">本日急上昇</span>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日急上昇（20,404 stars、本日 +297）。
+    7月ローンチ済だが今日再び急上昇。Tauri 2 + React のデスクトップシェル + Python FastAPI バックエンド。
+    30 種類のツール呼び出し対応モデル + Ollama（完全ローカル）。
+    書き込み・送信・シェル実行はデフォルトで承認が必要。
+    MCP も対応済みで Claude Code と組み合わせた使い方も可能。
+  </div>
+  <div class="card-verdict">
+    効率厨: MAX プラン定額で Claude Code を使っている今、追加 BYOK コストを払ってローカルエージェントを別途立てる理由は薄い。
+    将来オフライン作業・コスト削減フェーズで再評価。今は趣味的な調査に留める。
+  </div>
+  <a class="card-link" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener">github.com/andrewyng/openworker ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window" target="_blank" rel="noopener">
+      Grok Build（旧 Cursor）— SpaceX がリブランド完了、Agents Window を 3× 高速化してリリース
+    </a>
+  </div>
+  <div class="card-desc">
+    11月30日に SpaceX が Cursor を Grok Build にリブランド。
+    本 feed では初収録（12-02〜12-04 は掲載なし）。
+    Agents Window を VS Code 内部から独立した実装に書き直し、3倍高速化と主張。
+    IDE 自体・クラウドエージェント・サードパーティモデルは互換維持。
+    GitHub / Slack / Linear で <code>@Cursor</code> タグを使っているチームは 12/7 までに <code>@Build</code> に切り替えが必要。
+  </div>
+  <div class="card-verdict">
+    効率厨: Claude Code (MAX プラン定額) から Grok Build (SpaceX スタック) に乗り換える理由は今のところなし。
+    動向追跡は続けるが、ツールチェーン変更の判断は MRR 判定後に先送りでよい。
+  </div>
+  <a class="card-link" href="https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window" target="_blank" rel="noopener">thenextweb.com/news/grok-build-cursor-rename ↗</a>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">0件</span>
+</div>
+<p class="none-row">該当なし（今日の新着で明確に避けるべきものなし）</p>
+
+<!-- ===== 取得失敗ソース ===== -->
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong>
+  Obsidian changelog (obsidian.md) — ネットワークポリシーでDNS解決不可（継続的な制限）。
+  Anthropic News 12/5 記事 — ページに日付・カテゴリのみで本文未表示（プレースホルダー可能性）。
+</div>
+
+</body>
+</html>
