@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-06</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .tag-new { background: rgba(34,197,94,.2); color: var(--green); }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-06</h1>
+<div class="meta">
+  取得日: 2026-12-06 (JST) &nbsp;|&nbsp; 対象期間: 2026-12-04〜2026-12-06 &nbsp;|&nbsp;
+  ソース: Claude Code changelog / GitHub Trending / Anthropic news / WebSearch補完<br>
+  取得失敗: obsidian.md（ネットワーク制限）
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う
+  <span class="badge badge-green">3件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.337: <code>/plugin install &lt;git-url&gt;</code> 追加
+    </a>
+    <span class="tag tag-new">NEW</span>
+  </div>
+  <div class="card-desc">
+    GitHubリポジトリのアドレス（git@ / https:// / owner/repo形式）を渡すと、プラグインとしてClaude Codeに即追加・即適用できる機能が追加された。2026-12-04リリース。<br>
+    また「スキルをバックグラウンド実行」オプションも追加。Desktop / Cloud / Remote Controlセッションでスキルを裏に回せる（frontmatterに <code>background: false</code> で無効化）。
+  </div>
+  <div class="card-verdict">
+    👉 <code>/plugin install mattpocock/skills</code> の1コマンドで昨日までURLコピペが必要だったスキルセットを丸ごと取り込める。今すぐ試す価値あり。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.335: <code>claude mcp add --web</code> でリモートMCPをコネクタ化
+    </a>
+  </div>
+  <div class="card-desc">
+    ターミナルから <code>claude mcp add --web</code> を実行するだけで、リモートMCPサーバーをclaud.aiコネクタとして登録できるようになった。有料プランのみ対象（MAX=有料なので使える）。同バージョンで <code>/claude-api harness-audit</code> コマンドも追加—古いモデル向けエージェントコードを自動検出して修正案を提示する。
+  </div>
+  <div class="card-verdict">
+    👉 ローカルでしか動かなかったMCPサーバーをclaud.aiセッションから直接呼び出せるようになる。routineや定期エージェントの接続設定が大幅に楽になる場面で即使える。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.334: Auto-compact デフォルトが400Kトークンに
+    </a>
+  </div>
+  <div class="card-desc">
+    長い会話の自動圧縮タイミングが従来の約1Mトークンから約400Kに短縮された。<code>/config</code> から閾値を手動調整も可能。同バージョンでモデルピッカーに検索ボックスも追加（25モデル超で表示）。
+  </div>
+  <div class="card-verdict">
+    👉 日次feedエージェントのような長時間タスクでコンテキストが溜まりすぎてフリーズするケースが減る。設定不要でデフォルト適用済み、今日から恩恵がある。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値
+  <span class="badge badge-blue">0件</span>
+</div>
+<div class="none-row">該当なし（masatomanはMAX定額運用）</div>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見
+  <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener">
+      VoltAgent/awesome-design-md — DESIGN.mdで一貫ブランドUIをAIに生成させる
+    </a>
+    <span class="tag tag-new">+1,600⭐/日</span>
+  </div>
+  <div class="card-desc">
+    AnthropicやStripe等の有名ブランドのデザインシステムをMarkdownファイル化したコレクション。プロジェクトルートに置くと、AIがそのブランドに合わせたUIを一貫して生成する。colors / typography / componentsの仕様が人間可読形式でまとまっている。
+  </div>
+  <div class="card-verdict">
+    👉 工務店向けデモUIをブランドガイドラインに沿って量産する場面で使えそうだが、今の軸B優先度と合わせると着手は早くて来月。まず内容だけ確認しておく。
+  </div>
+  <a class="card-link" href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener">github.com/VoltAgent/awesome-design-md ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">
+      thesysdev/openui — 生成UIのオープンスタンダード仕様（+964⭐/日）
+    </a>
+  </div>
+  <div class="card-desc">
+    AIが生成するUIコンポーネントを標準化する仕様プロジェクト。ツール・フレームワーク間でAI生成UIを相互運用可能にすることを目指している。まだ仕様策定フェーズ。
+  </div>
+  <div class="card-verdict">
+    👉 生成UIをSaaSに埋め込む将来フェーズで参照価値が出る。今は★数だけwatchしておく。実装が追いつくのは数ヶ月先。
+  </div>
+  <a class="card-link" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">github.com/thesysdev/openui ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.336: Enterprise Admin Consoleからフック・ステータスラインを配布
+    </a>
+  </div>
+  <div class="card-desc">
+    Hooksとstatus lineをEnterprise Admin Consoleから組織全体に配布できるようになった。同バージョンでWebFetchが30秒無応答でタイムアウト（CLAUDE_CODE_WEBFETCH_SILENCE_MSで変更可）、Globがフォルダ指定パターンで高速化。
+  </div>
+  <div class="card-verdict">
+    👉 WebFetch timeout / Glob高速化は今すぐ恩恵があるが効果は微小。Enterprise配布機能は個人開発では不要。将来チーム化したときにまた確認。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠
+  <span class="badge badge-gray">1件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener">
+      Alishahryar1/free-claude-code — 「Claude Codeを無料で使う」非公式ハック
+    </a>
+    <span class="tag tag-new">+397⭐/日</span>
+  </div>
+  <div class="card-desc">
+    Claude Codeや複数のコーディングエージェントを無料で使えるとする非公式ツール。ターミナル・IDE・ブラウザから利用可能と謳う。
+  </div>
+  <div class="card-verdict">
+    👉 MAX定額ユーザーには不要。認証トークンの取り扱いが不透明で、ロックイン・漏洩リスクが高い。急激な★増加は宣伝目的のスター水増しの可能性もある。避ける。
+  </div>
+  <a class="card-link" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener">github.com/Alishahryar1/free-claude-code ↗</a>
+</div>
+
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong><br>
+  obsidian.md/changelog/ — ネットワーク制限（ホスト名が解決不可）。セッションのネットワーク設定に追加すれば取得可能。<br>
+  github.com/anthropics/claude-code/releases — リダイレクト後のGitHub HTMLが長文すぎてCHANGELOG.md本文を取得できず、code.claude.com/docs/en/changelogを代替使用。
+</div>
+
+</body>
+</html>
