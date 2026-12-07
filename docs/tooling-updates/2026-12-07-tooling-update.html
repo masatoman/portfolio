@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-07</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .tag-new { background: rgba(34,197,94,.2); color: var(--green); }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-07</h1>
+<div class="meta">
+  取得日: 2026-12-07 (JST) &nbsp;|&nbsp; 対象期間: 2026-12-05〜2026-12-07 &nbsp;|&nbsp;
+  ソース: Claude Code changelog / GitHub Trending / Anthropic news / WebSearch補完<br>
+  取得失敗: obsidian.md（継続的なネットワーク制限）
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う
+  <span class="badge badge-green">2件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">
+      ChromeDevTools/chrome-devtools-mcp — Chrome DevTools Protocol を MCP 経由でエージェントに公開
+    </a>
+    <span class="tag tag-new">GitHub +405⭐/日</span>
+  </div>
+  <div class="card-desc">
+    公式 Chrome DevTools チームが出している MCP サーバー（61K stars / +405 today）。
+    Claude Code などのコーディングエージェントから、ブラウザのコンソールログ取得・ネットワークリクエスト検査・DOM 操作・パフォーマンス計測が直接できるようになる。
+    Playwright でスクリーンショットを目視確認していた作業が、<code>console.error</code> の自動取得や XHR 失敗の即時検出に置き換わる。
+  </div>
+  <div class="card-verdict">
+    👉 ローカルデモのデバッグを「スクリーンショット目視」→「DevTools エラー自動取得」に昇格できる。
+    工務店デモの表示崩れ確認や demo-gallery の投票バグ検出にそのまま使える。今日 <code>claude mcp add</code> で試す。
+  </div>
+  <a class="card-link" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">github.com/ChromeDevTools/chrome-devtools-mcp ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code: Stop / SubagentStop フックがコンテキストをフィードバック可能に
+    </a>
+    <span class="tag tag-new">NEW</span>
+  </div>
+  <div class="card-desc">
+    Stop フックと SubagentStop フックが、フック実行結果をコンテキストとして Claude に返せるようになった。
+    従来はフックが発火してもターンが終了するだけだったが、今後はフック出力を受け取ってターンを継続（追加アクション・リトライ）させられる。
+    同タイミングで「バックグラウンドエージェントセッションがコールドリスタートなしに新バージョンへ更新」も追加済み。
+  </div>
+  <div class="card-verdict">
+    👉 日次 feed エージェントや routine の Stop フックでエラー内容を Claude に返してその場でリトライさせる構成が組める。
+    今の <code>tooling-update-watch</code> の失敗ハンドリングに即適用できる。今日 CLAUDE.md の hooks 設定に追記する価値あり。
+  </div>
+  <a class="card-link" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">code.claude.com/docs/en/changelog ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値
+  <span class="badge badge-blue">0件</span>
+</div>
+<div class="none-row">該当なし（masatoman は MAX 定額運用）</div>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見
+  <span class="badge badge-yellow">4件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-december-7-2026-mistral-rebuilds-le-chat-as-vibe-tesla-points-optimus-at-2027-i5c" target="_blank" rel="noopener">
+      Mistral Vibe — Le Chat をコーディングエージェント CLI として再構築（Dec 7 リリース）
+    </a>
+    <span class="tag tag-new">本日</span>
+  </div>
+  <div class="card-desc">
+    Mistral が Le Chat をコーディングエージェント「Vibe」としてリリース。
+    CLI は Apache 2.0 でオープンソース、エージェント本体は Mistral Large 4 で動作。
+    Pro / Team プラン対象。大規模コードベース向けを訴求。
+  </div>
+  <div class="card-verdict">
+    👉 Claude Code (MAX 定額) から乗り換える理由はなし。
+    ただし「オープンソース CLI + 大規模コードベース」という訴求が競合として成立してきた事実は把握しておく。
+    来四半期に MRR 判定後のツール見直しで再評価。
+  </div>
+  <a class="card-link" href="https://dev.to/hiroki-ii-ai/ai-daily-digest-december-7-2026-mistral-rebuilds-le-chat-as-vibe-tesla-points-optimus-at-2027-i5c" target="_blank" rel="noopener">dev.to — AI Daily Digest Dec 7 ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://startupcorners.com/digest/product-digest-2026-12-03" target="_blank" rel="noopener">
+      Google Antigravity — スケジュールタスクが同一会話を引き継いで毎回継続実行
+    </a>
+  </div>
+  <div class="card-desc">
+    Google が発表した自動化ツール。スケジュール実行されたタスクが、前回の会話コンテキストをそのまま引き継いで次回実行を開始できる。
+    Claude Code の Scheduled Task（毎回新規セッション）とは設計が異なり、長期プロジェクトの「継続型」自動化に向く設計。
+    Google スタック限定。
+  </div>
+  <div class="card-verdict">
+    👉 「継続会話型スケジュール実行」という設計パターンとして参考価値あり。
+    Claude Code 側の実装ヒントになる可能性があるが、現状は Google スタック限定。
+    Claude Code の ScheduleWakeup と組み合わせる応用パターンが公開されたら再検討。
+  </div>
+  <a class="card-link" href="https://startupcorners.com/digest/product-digest-2026-12-03" target="_blank" rel="noopener">startupcorners.com ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://trewknowledge.com/2026/12/04/ai-this-week-big-launches-meet-hard-questions-about-safety/" target="_blank" rel="noopener">
+      Amazon Ergo — Claude Code 等で動くオープンウェイト コーディングモデル（400+ tokens/sec）
+    </a>
+  </div>
+  <div class="card-desc">
+    Amazon がリリースしたオープンウェイトのコーディング特化モデル。
+    Claude Code / Codex / OpenCode / Kiro 等の推論パイプラインで動作すると報告あり。
+    一部ベンチマークで 400+ tokens/sec（ターボモードで 2,200 tokens/sec との情報もあるが信頼度低め）。
+    スループット重視の場面で既存モデルの代替として使える可能性。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額でトップモデルを使えている今、追加コスト・切り替えコストを払う理由は薄い。
+    公式ベンチマーク（精度 / コスト）が出てから判断。軸 B の MRR 判定後にモデル選択の見直しを行う時期に再確認。
+  </div>
+  <a class="card-link" href="https://trewknowledge.com/2026/12/04/ai-this-week-big-launches-meet-hard-questions-about-safety/" target="_blank" rel="noopener">trewknowledge.com ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener">
+      RinDig/icm-architect — ICM ワークスペース設計エージェントスキル（+2,723⭐/日 急スパイク）
+    </a>
+    <span class="tag tag-new">+2,723⭐/日</span>
+  </div>
+  <div class="card-desc">
+    プロセスやアイデアを ICM ワークスペース構造に設計し直す、またはフォルダ構成を ICM 形式に再構築するエージェントスキル。
+    本日 GitHub Trending で突出した急上昇（+2,723⭐）。
+    「ICM」が特定プラットフォームに依存する可能性があり、汎用性は不明。
+  </div>
+  <div class="card-verdict">
+    👉 「ICM ワークスペース」が何を指すか公式ドキュメントで確認してから判断が必要。
+    急激なスター増加は宣伝効果またはスター水増しの可能性があり、実際の有用性を裏付ける独立したレビューが出るまで様子見。
+  </div>
+  <a class="card-link" href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener">github.com/RinDig/icm-architect ↗</a>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠
+  <span class="badge badge-gray">1件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener">
+      Niko1221/Strata — 消費者向け PC で大型 AI モデルをワンクリック実行
+    </a>
+    <span class="tag tag-new">GitHub #1 +1,170⭐/日</span>
+  </div>
+  <div class="card-desc">
+    Windows / Linux / Mac でローカル AI モデルをワンクリック実行できるとする C++ 製ランナー。
+    本日 GitHub Trending 1位（53,789 stars / +1,170 today）。
+    一般消費者向けの手軽さを訴求。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額でトップクラスのモデルを使えている今、低性能ローカルモデルに切り替えるコストメリットはゼロ。
+    「ワンクリック」系ツールは依存関係管理が不透明なケースが多く、セキュリティリスクを伴う。
+    急激なスター増加（#1 トレンド）は宣伝効果の可能性も高い。避ける。
+  </div>
+  <a class="card-link" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener">github.com/Niko1221/Strata ↗</a>
+</div>
+
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong><br>
+  obsidian.md/changelog/ — ネットワーク制限（継続的。セッションのネットワーク設定に追加すれば取得可能）。<br>
+  github.com/anthropics/claude-code/releases — リダイレクト後の GitHub HTML で CHANGELOG.md 本文が取得不可。code.claude.com/docs/en/changelog + WebSearch 情報を代替使用。
+</div>
+
+</body>
+</html>
