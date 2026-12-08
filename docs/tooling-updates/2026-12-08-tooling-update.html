@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-08</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title a { color: inherit; text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .card-link:hover { color: var(--text); }
+    .none-row {
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+    .failure-box {
+      margin-top: 32px;
+      padding: 12px 16px;
+      background: var(--gray-bg);
+      border: 1px solid var(--gray-border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .tag-new { background: rgba(34,197,94,.2); color: var(--green); }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-08</h1>
+<div class="meta">
+  取得日: 2026-12-08 (JST) &nbsp;|&nbsp; 対象期間: 2026-12-06〜2026-12-08 &nbsp;|&nbsp;
+  ソース: Claude Code CHANGELOG (GitHub raw) / GitHub Trending / Anthropic news / WebSearch補完<br>
+  重複除去: 直近3日分（12-05〜12-07）掲載済み項目を除外済み<br>
+  取得失敗: obsidian.md（継続的ネットワーク制限）/ releasebot.io（ネットワーク制限）
+</div>
+
+<!-- ===== 🟢 即使う ===== -->
+<div class="section-title">
+  🟢 即使う
+  <span class="badge badge-green">2件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">
+      Claude Code 2.1.339: Code Mode に <code>/background</code> と <code>/fork</code> が追加
+    </a>
+    <span class="tag tag-new">NEW</span>
+  </div>
+  <div class="card-desc">
+    claude.ai/code のブラウザ Code Mode で <code>/background</code>（バックグラウンド実行）と <code>/fork</code>（会話フォーク）が使えるようになった。
+    従来はローカルターミナルや Remote Control でしか使えなかった操作が、ブラウザのみで完結するようになる。
+    同バージョンで Haiku 5.5 が Bedrock / Vertex / Amazon Foundry の <code>/model</code> に追加。
+    また 2.1.337 で入ったクラウドセッションの refused request 連鎖バグのリバートも含む（即時修正済み）。
+  </div>
+  <div class="card-verdict">
+    👉 Code Mode でスケジュールタスクやフィードエージェントをブラウザから直接フォーク・バックグラウンド送りにできる。
+    ローカルターミナルを開かず計画系作業が完結する場面で今日から使える。
+    <code>npm update -g @anthropic-ai/claude-code</code> でアップデート。
+  </div>
+  <a class="card-link" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">github.com/anthropics/claude-code — CHANGELOG.md ↗</a>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">
+      tt-a1i/archify — コード/説明文からアーキテクチャ図を自動生成するエージェントスキル（Claude Code 対応）
+    </a>
+    <span class="tag tag-new">GitHub +712⭐/日</span>
+  </div>
+  <div class="card-desc">
+    アーキテクチャ図・ワークフロー図・シーケンス図・データフロー図をコードや説明文から生成するエージェントスキル。
+    MIT ライセンス・Claude Code / Codex CLI / Cursor / OpenCode 対応。
+    生成した図を元のコードと照合する検証機能付き（エージェントが図に存在しないコンポーネントを追加した場合、自己診断して修正案を出す）。
+    出力は自己完結 HTML（アニメーション付き、PNG/SVG エクスポート可）。
+    インストール: <code>npx skills add tt-a1i/archify -g</code>
+  </div>
+  <div class="card-verdict">
+    👉 ポートフォリオの local-business デモやヒアリング資料の構成図を「コード見せてアーキテクチャ図作って」の一言で生成できる。
+    「図の中に嘘の要素がないか検証する」設計は、商談ペライチに添付する図の信頼性確保に直結する。
+    今日 <code>npx skills add tt-a1i/archify -g</code> で追加して portfolio のコード構成図を試作してみる価値あり。
+  </div>
+  <a class="card-link" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">github.com/tt-a1i/archify ↗</a>
+</div>
+
+<!-- ===== 💰 課金価値 ===== -->
+<div class="section-title">
+  💰 課金価値
+  <span class="badge badge-blue">0件</span>
+</div>
+<div class="none-row">該当なし（masatoman は MAX 定額運用）</div>
+
+<!-- ===== 🟡 様子見 ===== -->
+<div class="section-title">
+  🟡 様子見
+  <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/jackwener/opencli" target="_blank" rel="noopener">
+      jackwener/OpenCLI — ログイン済みブラウザ経由でウェブサイトをAIエージェント向けCLIに変換
+    </a>
+    <span class="tag tag-new">GitHub +124⭐/日</span>
+  </div>
+  <div class="card-desc">
+    ログイン済みの Chrome セッションを使ってウェブサービスを確定的 CLI インターフェースに変換し、AI エージェントから操作できるようにするツール。
+    スキルとして追加: <code>npx skills add jackwener/opencli</code>。
+    自前 MCP サーバーを立てずにサービス自動化を実現できる可能性がある。
+    GitHub に同名リポジトリが多数あり（フォーク）、jackwener/opencli が本家。現在 15〜23K stars 程度。
+  </div>
+  <div class="card-verdict">
+    👉 Supabase ダッシュボードや demo-gallery 操作をエージェントに委譲できる可能性があるが、
+    ブラウザのログインセッションをスクリプト経由で共有する設計はセキュリティリスクを慎重に確認する必要がある。
+    今日は README を読んで認証トークンの扱いを確認してから判断。
+  </div>
+  <a class="card-link" href="https://github.com/jackwener/opencli" target="_blank" rel="noopener">github.com/jackwener/opencli ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">
+      magnitudedev/magnitude — GPU / RAM / SSD をまたいでモデルを分散実行する Rust 製推論エンジン
+    </a>
+    <span class="tag tag-new">GitHub +1,026⭐/日</span>
+  </div>
+  <div class="card-desc">
+    一般的な PC の GPU・RAM・SSD を組み合わせてモデルを分散実行する Rust 製推論エンジン。
+    VRAM が足りない環境でも大型モデルを動かせることを目標としている。
+    GitHub Trending 7位（本日 +1,026⭐）で急上昇中。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額でトップモデルを使えている今、低性能ローカル実行に切り替えるコストメリットはない。
+    将来コスト削減フェーズ（MRR 判定後）またはオフライン要件が出た時に再検討。
+  </div>
+  <a class="card-link" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">github.com/magnitudedev/magnitude ↗</a>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">
+      Claude Code 2.1.339: auto mode の組み込み安全チェックが direct / gateway 接続で廃止予告
+    </a>
+  </div>
+  <div class="card-desc">
+    API を直接叩くか独自ゲートウェイ経由で Claude Code を使っているユーザーに対して、
+    auto mode の組み込み安全チェック（危険コマンドの事前確認など）が今後廃止される旨の警告が追加された。
+    claude.ai/code の標準 MAX プラン経由であれば現時点では影響なし。
+  </div>
+  <div class="card-verdict">
+    👉 claude.ai/code 標準経路で MAX プラン運用中のため今すぐの影響はなし。
+    将来 API 直叩きや独自パイプラインを組む場合は安全チェックを自分で実装する必要があることを念頭に置く。
+  </div>
+  <a class="card-link" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">github.com/anthropics/claude-code — CHANGELOG.md ↗</a>
+</div>
+
+<!-- ===== 🚫 罠 ===== -->
+<div class="section-title">
+  🚫 罠
+  <span class="badge badge-gray">0件</span>
+</div>
+<div class="none-row">該当なし（今日の新着で明確に避けるべきものなし）</div>
+
+<div class="failure-box">
+  <strong>取得失敗ソース:</strong><br>
+  obsidian.md/changelog/ — 継続的なネットワーク制限（ホスト名未解決）。セッションのネットワーク設定に追加すれば取得可能。<br>
+  releasebot.io — ネットワーク制限（新規ホスト、セッション設定外）。<br>
+  Anthropic news (anthropic.com/news) — 2026-12-07〜08 は新着なし（確認済み）。
+</div>
+
+</body>
+</html>
