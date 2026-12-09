@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-09</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    .urgent-badge {
+      display: inline-block;
+      background: #dc2626;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-09</h1>
+<div class="meta">
+  取得日: 2026-12-09 (JST 09:00) ／ 対象期間: 直近 ~2日 ／
+  ソース: Claude Code changelog (raw.githubusercontent.com) · Anthropic News · GitHub Trending · WebSearch ／
+  取得失敗: obsidian.md (ネットワーク制限) · claudekit.io (同) ／
+  重複除去: 2026-12-06〜08 掲載済み項目を除外
+</div>
+
+<!-- ========== 🟢 即使う ========== -->
+<div class="section-title">
+  🟢 即使う
+  <span class="badge badge-green">1件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md" target="_blank">
+      Claude Code v2.1.340 — 12/17 ゲートウェイ設定廃止・lockedEffortLevel 追加
+    </a>
+    <span class="urgent-badge">⚠️ 12/17 期限</span>
+  </div>
+  <div class="card-desc">
+    最新リリース。大きく3点。①<strong>12月17日以降、Claude Desktop で受け付けられなくなる設定が4つある</strong>（Startup warnings で警告済み）。②組織管理者が <code>lockedEffortLevel</code> でメンバーの effort を固定できるようになった。③ Vertex AI の Enterprise 環境で Google サインインが <code>/login</code> から使えるようになった。
+  </div>
+  <div class="card-verdict">
+    👉 ①が今すぐ確認必須。Claude Desktop を使っている場合、<code>~/.claude/settings.json</code> に廃止予定の設定が残っていないかを今週中に確認・削除する。放置すると 12/17 以降に設定が無効化されてルーティンが止まる可能性がある。②③は個人ユーザーには直接影響なし。
+  </div>
+</div>
+
+<!-- ========== 💰 課金価値 ========== -->
+<div class="section-title">
+  💰 課金価値
+  <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-note">該当なし（新規の有料ツールリリースなし）</p>
+
+<!-- ========== 🟡 様子見 ========== -->
+<div class="section-title">
+  🟡 様子見
+  <span class="badge badge-yellow">2件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/andrewyng/openworker" target="_blank">
+      andrewyng/openworker — Andrew Ng 製 ローカルAIコワーカー + Harness SDK
+    </a>
+  </div>
+  <div class="card-desc">
+    Andrew Ng（DeepLearning.AI）が公開したオープンソース。①デスクトップアプリ: スケジュールタスク設定可、GitHub/Slack/メール連携、ローカル or クラウドモデル選択、NVIDIA OpenShell サンドボックスでコマンド実行。②Harness SDK: TypeScript + Rust でエージェントループ・ツール呼び出し・承認フロー・ストリーミングを自前で実装できる。現在 open beta。★22k、今日 +247。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額で Claude Code を使っている今、デスクトップアプリ本体を乗り換える理由はない。ただし Harness SDK の「スケジュールタスク + 承認ログ設計」は将来クライアント向けツールを作る際の実装パターン参考になる。今すぐ使うより月1の再確認でよい。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/ruvnet/ruflo" target="_blank">
+      ruvnet/ruflo — マルチエージェントスウォーム TypeScript ハーネス
+    </a>
+  </div>
+  <div class="card-desc">
+    複数エージェントが並列で動く「スウォーム」構造を TypeScript で組めるハーネス。自律ワークフロー・タスク分散・進捗監視を単一リポジトリで管理できる設計。★83k（既存の大型プロジェクト）、今日 +129。
+  </div>
+  <div class="card-verdict">
+    👉 軸 B 6経路並列ヒアリングを本格オーケストレーションするフェーズ（2027年春以降）になったら設計参考にできる。現在は主軸確定 11月末・MVP 投入 12-2月フェーズなので、ツール調査より実行が優先。ブックマーク止まりでよい。
+  </div>
+</div>
+
+<!-- ========== 🚫 罠 ========== -->
+<div class="section-title">
+  🚫 罠
+  <span class="badge badge-gray">3件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/unslothai/unsloth" target="_blank">
+      unslothai/unsloth — ローカル LLM 実行・ファインチューニング UI（★82k）
+    </a>
+  </div>
+  <div class="card-desc">
+    LLM と拡散モデルをローカルで動かす・学習させるための UI。今日 +465 で trending 入り。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額でトップモデルを使い倒している今、ローカル切替に意味がない。GPU ハードウェアコスト・チューニング工数を足すと完全に割高。MRR 判定後にコスト削減フェーズが来たら再評価。
+  </div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
+      BitterSecurity/Decepticon — 自律ハッキングエージェント（レッドチーム向け）
+    </a>
+  </div>
+  <div class="card-desc">
+    レッドチーム・ペネトレーションテスト用の自律エージェント。今日 +714 で急上昇。セキュリティ研究・CTF などの認可済み環境向け。
+  </div>
+  <div class="card-verdict">
+    👉 ポートフォリオの工務店向け開発・個人ブログ運用で使う局面がない。セキュリティ研究コンテキスト外での使用はリスクのみ。スルー推奨。
+  </div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/jesdga95/basalt" target="_blank">
+      jesdga95/basalt — NVIDIA Blackwell GPU 向け高速ローカル推論エンジン
+    </a>
+  </div>
+  <div class="card-desc">
+    C++ 製の推論エンジン。NVIDIA Blackwell アーキテクチャに最適化。今日 +618。
+  </div>
+  <div class="card-verdict">
+    👉 NVIDIA Blackwell チップが前提で汎用性なし。クラウド環境・Mac ユーザーには無関係。
+  </div>
+</div>
+
+</body>
+</html>
