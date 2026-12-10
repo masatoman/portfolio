@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-10</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    .urgent-badge {
+      display: inline-block;
+      background: #dc2626;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-10</h1>
+<div class="meta">
+  取得日: 2026-12-10 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-08〜12-10）／
+  ソース: Claude Code changelog (code.claude.com) · Anthropic News · GitHub Trending · WebSearch ／
+  取得失敗: obsidian.md（ネットワーク制限）／
+  重複除去: 2026-12-07〜09 掲載済み項目を除外（v2.1.340・openworker・ruflo・unsloth・Decepticon・basalt）
+</div>
+
+<!-- ========== 🟢 即使う ========== -->
+<div class="section-title">
+  🟢 即使う
+  <span class="badge badge-green">1件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank">
+      Claude Code v2.1.341 (12/9) — 破壊的変更2点・今日の settings 確認必須
+    </a>
+    <span class="urgent-badge">⚠️ 要確認</span>
+  </div>
+  <div class="card-desc">
+    昨日リリース。<strong>破壊的変更2点が今日確認必須</strong>。①サンドボックス内コマンドが SSH やクラウドのログイン情報をデフォルトで読まなくなった（許可するには <code>sandbox.filesystem.allowRead</code> を設定）。② <code>claude -p</code> が別アカウント/APIキーのセッション継続前に停止するようになった（続行には <code>--allow-account-switch</code> か <code>CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1</code> が必要）。Windows の PreToolUse フック(バックスラッシュ)も変更あり・削除推奨。<br>
+    追加機能: <code>customHeadersHelper</code> 設定（ゲートウェイ向けHTTPヘッダー付与）、セルフホストランナー強化、クラウドセッション再起動後にサブエージェントを自動再開、Remote Control の Changes ペインに「Compare against」追加。
+  </div>
+  <div class="card-verdict">
+    👉 スケジュールタスクや <code>claude -p</code> を使っているルーティンは今日中に動作確認。SSH / クラウド認証が必要なコマンドをサンドボックスで実行しているなら <code>sandbox.filesystem.allowRead</code> の追加が必須。バグ修正56件含む。
+  </div>
+</div>
+
+<!-- ========== 💰 課金価値 ========== -->
+<div class="section-title">
+  💰 課金価値
+  <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-note">該当なし（新規の有料ツールリリースなし）</p>
+
+<!-- ========== 🟡 様子見 ========== -->
+<div class="section-title">
+  🟡 様子見
+  <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/mksglu/context-mode" target="_blank">
+      mksglu/context-mode — コーディングエージェントのコンテキスト消費を大幅削減するローカルプラグイン（★35k）
+    </a>
+  </div>
+  <div class="card-desc">
+    ツールの出力をコーディングエージェントのコンテキストウィンドウ外に保持し、コンテキスト消費を大幅に減らすローカルプラグイン（JavaScript）。今日 +114。長いセッションで有効で、自動コンパクションの発生頻度を下げられる可能性。
+  </div>
+  <div class="card-verdict">
+    👉 Claude Code のスケジュールタスクや長文生成セッションでコンテキスト圧迫が気になるなら試す価値あり。ただし Claude Code との互換性・動作は未確認。まず README と使い方を精読してから判断。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/hindsightai/hindsight" target="_blank">
+      hindsightai/hindsight — 学習して記憶を育てるエージェント向けメモリシステム（★68k、今日 +1,573）
+    </a>
+  </div>
+  <div class="card-desc">
+    エージェントが過去の行動から学習し、記憶を積み上げていくオープンソースのメモリシステム（Python）。今日 GitHub Trending 4位。複数ランでの一貫性や学習ループの設計が特徴で、ルーティンエージェントの精度向上に使える可能性がある。
+  </div>
+  <div class="card-verdict">
+    👉 現在の Claude Code の CLAUDE.md / Memory ファイルベースの記憶管理を外部メモリに委ねる設計変更が可能かを確認する価値あり。ただし現ルーティンが安定動作している今、移行コストと得られる恩恵を天秤にかけて判断。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/langbot-app/LangBot" target="_blank">
+      langbot-app/LangBot — LINE / Slack / Discord 等 多プラットフォーム対応エージェントBot基盤（★20k、今日 +265）
+    </a>
+  </div>
+  <div class="card-desc">
+    Discord・Slack・Telegram・LINE・企業WeChat・Lark など多数のIMプラットフォームに対応したエージェント型Bot開発基盤（Python）。IM連携済みのエージェントワークフローを比較的少ないコードで構築できる設計。
+  </div>
+  <div class="card-verdict">
+    👉 軸B工務店向けLINE連携MVP（12〜2月投入予定）の実装候補として記録。電話・LINEで問い合わせを受けてスケジュール・日報を返すボット機能を実装する場面で使えるか、主軸確定後に設計レベルで検討する。
+  </div>
+</div>
+
+<!-- ========== 🚫 罠 ========== -->
+<div class="section-title">
+  🚫 罠
+  <span class="badge badge-gray">3件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/magnitudedev/magnitude" target="_blank">
+      magnitudedev/magnitude — GPU・RAM・SSD 分散でPCで大規模モデルを動かすオープンソース推論エンジン（★14k、今日 +1,598）
+    </a>
+  </div>
+  <div class="card-desc">
+    GPU・RAM・SSD にモデルを分散配置し、一般的なMacやPCでも大規模モデルを実行できる Rust 製の推論エンジン。今日 GitHub Trending 1位で急上昇。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額でトップモデルをクラウド実行している今、ローカル推論への切替はハードウェアコスト・設定工数・レスポンス速度で確実に不利。MRR判定（2027年6月）後にコスト最適化フェーズが来たら再評価。今はスルー。
+  </div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/ethanplusai/sellbird" target="_blank">
+      ethanplusai/sellbird — Claude / ChatGPT API 使用の営業アウトリーチ自動化基盤（★9.7k、今日 +264）
+    </a>
+  </div>
+  <div class="card-desc">
+    企業・担当者の発見からメール送信・返信対応まで自動化する営業アウトリーチ基盤（Python）。内部でClaude/ChatGPTのAPIを直接呼び出す設計で、使うほどAPI費用が発生する。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額の上に API 課金が重なる二重コスト構造になる。工務店向け営業は対面・電話・LINE が刺さる層なので、メールアウトリーチ自動化のROIが薄い。軸B戦略とも合わない。スルー推奨。
+  </div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank">
+      PurpleDoubleD/locally-uncensored — チャット・画像生成・コーディングAgent統合ローカルAIスタジオ（★6.3k、今日 +504）
+    </a>
+  </div>
+  <div class="card-desc">
+    チャット・画像・動画生成・コーディングエージェントを一つにまとめたローカルAIスタジオ（TypeScript）。WindowsとLinux対応。ローカルで全機能を完結させるコンセプト。
+  </div>
+  <div class="card-verdict">
+    👉 MAX 定額でクラウドAPIを使っている今、ローカル移行は速度・精度・維持コストで確実に割高。名前の「uncensored」が示す方向性は個人開発SaaSのブランドリスクにもなりうる。スルー推奨。
+  </div>
+</div>
+
+</body>
+</html>
