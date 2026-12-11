@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-11</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    .urgent-badge {
+      display: inline-block;
+      background: #dc2626;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-11</h1>
+<div class="meta">
+  取得日: 2026-12-11 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-09〜12-11）／
+  ソース: Claude Code changelog (code.claude.com) · Anthropic News · GitHub Trending · WebSearch ／
+  取得失敗: obsidian.md（ネットワーク制限）· havoptic.com（ネットワーク制限）／
+  重複除去: 2026-12-08〜10 掲載済み項目を除外（v2.1.341・mksglu/context-mode・hindsightai/hindsight・langbot-app/LangBot・magnitudedev/magnitude・sellbird・locally-uncensored）
+</div>
+
+<!-- ========== 🟢 即使う ========== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">2件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">
+      Claude Code 2.1.345（12/10リリース）
+    </a>
+    <span class="urgent-badge">要確認</span>
+  </div>
+  <div class="card-desc">
+    ワークフロー途中再開が <code>p</code> キー1つで可能に。失敗 or 停止したワークフローを <code>/workflows</code> から再開でき、完了済みエージェントは再実行しない。<code>/changelog</code> へのコマンドリネーム（旧 <code>/release-notes</code>）。<code>npm install</code> on Node 18/20 で古いバージョン（2.1.197）がインストールされるバグ修正（Node バージョン固定運用している人は要確認）。Enterprise sign-in に Vertex AI / Entra ID 追加。
+  </div>
+  <div class="card-verdict">
+    → 長時間ワークフローで途中失敗するたびに最初から再実行していた手間がゼロに。今日から <code>p</code> キーを覚えておく。
+  </div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://www.anthropic.com/news" target="_blank" rel="noopener">
+      Anthropic: エージェント向け async tools リリース（12/10）
+    </a>
+  </div>
+  <div class="card-desc">
+    エージェントが長時間ツール実行（ファイル変換・外部API待ち等）の完了を待たずに他タスクを並行処理できる機能。ツールが応答を返すまでエージェントがブロックされなくなる。
+  </div>
+  <div class="card-verdict">
+    → マルチエージェント設計でボトルネックになっていた「長いツール待ち」を解消できる。複数 MCP ツールを並べるワークフローで即適用価値あり。
+  </div>
+</div>
+
+<!-- ========== 💰 課金価値 ========== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<div class="none-note">該当なし（今回の新着に有料追加価値のある項目なし）</div>
+
+<!-- ========== 🟡 様子見 ========== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">
+      NousResearch/hermes-agent（GitHub Trending 1位、270K stars）
+    </a>
+  </div>
+  <div class="card-desc">
+    ユーザーと共に成長・適応する設計の自律エージェント。今日の trending で +384 stars。270K という異常なスター数は以前から注目されていたリポジトリ。
+  </div>
+  <div class="card-verdict">
+    → 概念は面白いが「どう成長するか」の実装詳細が不明。Claude Code の skills/memory で事足りている今、調査コストが先に来る。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener">
+      MiniMax-AI/minimax-code（GitHub Trending、2.9K stars）
+    </a>
+  </div>
+  <div class="card-desc">
+    コスト・アテンション制限下での強いコーディング結果を謳うツール。今日 +201 stars。
+  </div>
+  <div class="card-verdict">
+    → MAX プラン定額運用中で Claude Code が主戦場。乗り換えコストに見合う差が今のところ見えない。モデル性能比較記事のネタとしては使える。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener">
+      zed-industries/gpui（GitHub Trending、4.5K stars、+948）
+    </a>
+  </div>
+  <div class="card-desc">
+    GPU 加速の Rust UI フレームワーク。即時モードと保持モードを組み合わせた設計。今日は大幅急上昇。
+  </div>
+  <div class="card-verdict">
+    → TS/Next.js スタック中心の今は直接関係なし。Zed エディタ本体の内部フレームワークを OSS 化した動き、として認識しておく程度。
+  </div>
+</div>
+
+<!-- ========== 🚫 罠 ========== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">1件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    Whalesync Workflows Beta（12/10 ベータ開始）
+  </div>
+  <div class="card-desc">
+    Claude/ChatGPT 経由で HubSpot・Slack・Stripe・Airtable 等を繋ぐ MCP 対応ワークフロー自動化サービス。
+  </div>
+  <div class="card-verdict">
+    → 現在の Vercel+Supabase スタックには接合点がほぼなく、HubSpot/Airtable 自体を使っていない。ベータ版のうちはロックインリスクも高い。今後 B2B SaaS 連携が必要になった時に再検討。
+  </div>
+</div>
+
+</body>
+</html>
