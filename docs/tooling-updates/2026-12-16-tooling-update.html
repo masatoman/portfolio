@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-16</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .badge-urgent { background: rgba(239,68,68,.15);  color: var(--urgent); font-size: 0.65rem; padding: 1px 7px; border-radius: 999px; font-weight: 700; margin-left: 6px; vertical-align: middle; }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-16</h1>
+<div class="meta">
+  取得日: 2026-12-16 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-14〜12-16）／
+  ソース: Claude Code CHANGELOG (raw.githubusercontent.com) · Anthropic News · GitHub Trending · WebSearch ／
+  重複除去: 2026-12-13〜15 掲載済み項目を除外（v2.1.347・heygen-com/hyperframes・openai/skills・Alishahryar1/free-claude-code・NousResearch/hermes-agent・AlexsJones/llmfit・abhinavxd/libredesk・KeygraphHQ/shannon・mksglu/context-mode・Amazon Ergo-1.0・Cursor→Grok Build・他）
+</div>
+
+<!-- ========== 🟢 即使う ========== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">2件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/CHANGELOG.md" target="_blank" rel="noopener">
+      Claude Code v2.1.348 — <code>attachments</code> フック対応・<code>~/.claude.json</code> 自動復元・バックグラウンド再起動バグ修正
+    </a>
+  </div>
+  <div class="card-desc">
+    v2.1.347（12/15 掲載）以降の最新版。3つの変更が入った。① <code>UserPromptSubmit</code> フックの入力に <code>attachments</code> フィールドが追加され、ユーザーが添付した画像のファイルパスを hooks スクリプト内で参照できるようになった。② <code>CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</code> 環境変数が追加され、<code>claude -p</code> 実行時に <code>~/.claude.json</code> が壊れていた場合に最新の正常バックアップから自動復元できる。③ 停止済みのバックグラウンドコマンド・エージェント・Monitor・MCP 呼び出しが勝手に再起動するバグが修正された。
+  </div>
+  <div class="card-verdict">
+    → <code>claude update</code> で更新後にすぐ確認。hooks や routine でバックグラウンドプロセスが「止めても動き続ける」問題が出ていた場合は今回の修正で解消する。<code>UserPromptSubmit</code> フックに画像処理ロジックを追加したい場合は <code>attachments</code> フィールドが使えるようになった。<code>CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</code> は環境変数を仕込んでおくだけで config 破損時の保険になる（コストゼロ）。
+  </div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    Claude Desktop 4設定廃止 最終警告 — <strong style="color:var(--urgent)">明日 12/17 が期限</strong>
+    <span class="badge-urgent">今日が最終日</span>
+  </div>
+  <div class="card-desc">
+    v2.1.340 から起動時に警告が出ていた「4設定の廃止」がいよいよ明日 2026年12月17日に適用される。対象設定を直していないと 12/17 以降は Claude Desktop がその設定を完全に無視する。CLI 専用（<code>claude</code> コマンドのみ）の運用なら影響なし。
+  </div>
+  <div class="card-verdict">
+    → Claude Desktop（デスクトップアプリ）を使っている場合のみ。起動時に黄色い警告が出ているなら今日中に設定ファイルを修正する。すでに修正済みなら対応不要。明日以降に設定が無視されると予期しない動作変化が起きる可能性がある。
+  </div>
+</div>
+
+<!-- ========== 💰 課金価値 ========== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<div class="none-note">該当なし（今回の新着に有料追加価値のある項目なし）</div>
+
+<!-- ========== 🟡 様子見 ========== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">
+      mattpocock/skills — Claude Code Marketplace 対応のエンジニア向けスキルセット（Shell）
+    </a>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日急上昇。Matt Pocock（Total TypeScript の作者）が自分のエージェント設定から切り出した実用スキル集。Claude Code の公式 Marketplace に登録済みで <code>/plugin install mattpocock-skills</code> 1コマンドで入る。主なスキル: <code>to-prd</code>（会話のコンテキストを PRD 化して GitHub Issue 投入）、<code>to-issues</code>（プランを垂直スライスで独立した Issue に分解）、<code>zoom-out</code>（エージェントにコード全体の文脈を再把握させる）、<code>handoff</code>（会話を引き継ぎ文書にまとめ次のエージェントに渡す）。
+  </div>
+  <div class="card-verdict">
+    → <code>/plugin install mattpocock-skills</code> で入れて中身を確認するだけなら今日できる。<code>handoff</code> スキルは長い会話コンテキストをコンパクトにする用途で routine と組み合わせて使える可能性あり。<code>to-issues</code> は軸 B のヒアリング設計フェーズでタスク分解に使えるか検討の価値あり。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
+      obra/superpowers — 252K stars のエージェントスキルフレームワーク（Shell, MIT, Claude Code 対応）
+    </a>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日急上昇（再浮上）。Jesse Vincent と Prime Radiant チームが開発・維持するスキルフレームワーク。Claude Code・Cursor・Codex・Gemini CLI など複数エージェント対応。版数は 6.2.0。個々のスキルではなく「スキル設計の方法論ごとパッケージした骨格」という位置づけ。規模が大きくインストール手順がエージェントごとに異なる（Claude Code は Plugin Marketplace 経由）。
+  </div>
+  <div class="card-verdict">
+    → mattpocock/skills が「すぐ使えるスキル集」なら、superpowers は「スキル設計の哲学ごと学べるリファレンス」。先に mattpocock/skills を試してから、スキル設計を深掘りしたい時の参照先として覚えておく順番が効率的。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://www.coderabbit.ai/verify" target="_blank" rel="noopener">
+      CodeRabbit Verify — PR マージ前にテストシナリオを自動生成・サンドボックス実行（public beta）
+    </a>
+  </div>
+  <div class="card-desc">
+    2026年11月18日に public beta 公開。PR に <code>@coderabbitai verify</code> とコメントするだけで、その PR の変更内容からテストシナリオを自動生成し、サンドボックスで実行してスクリーンショット・ログ付きで結果を返す。失敗詳細をコーディングエージェントに渡して自動修正させるフローも組める。現時点で beta は無料。post-beta の価格は未発表。
+  </div>
+  <div class="card-verdict">
+    → ソロ開発の現フェーズでは正式 PR レビューフローがないため今すぐ使う場面は薄い。ただし beta 無料で試せるため、次に portfolio に大きい機能追加をする際に 1度試しておくと「CI に組み込む価値があるか」の判断材料になる。急がない。
+  </div>
+</div>
+
+<!-- ========== 🚫 罠 ========== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">1件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">
+      BitterSecurity/Decepticon — 自律型レッドチームハッキングエージェント（Python, GitHub Trending）
+    </a>
+  </div>
+  <div class="card-desc">
+    GitHub Trending 本日 1位。ソースコードを読んで脆弱性を検出し、自律的にエクスプロイトを試みる Python 製ハッキングエージェント。先週も同系統の KeygraphHQ/shannon がトレンド入りしており、このカテゴリのツールが連続してトレンド上位に来ている。
+  </div>
+  <div class="card-verdict">
+    → 「試しに portfolio に走らせる」= 無許可の自動攻撃。authorized test 環境・ペンテスト契約が前提のツールで、個人の本番サイトに使うと自分のサイトでも意図せず問題を引き起こす。今の用途なし。先週の shannon と同じ理由でスキップ。
+  </div>
+</div>
+
+<div class="failed-sources">
+  ⚠️ 取得失敗ソース: obsidian.md（このセッションのネットワーク設定でアクセス不可・毎回同じ）／ github.com/anthropics/claude-code/releases（GitHub API 権限なし、raw CHANGELOG から代替取得済み）
+</div>
+
+</body>
+</html>
