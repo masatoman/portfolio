@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-17</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-17</h1>
+<div class="meta">
+  取得日: 2026-12-17 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-15〜12-17）／
+  ソース: Claude Code GitHub Releases · Anthropic News · GitHub Trending · WebSearch ／
+  重複除去: 2026-12-14〜16 掲載済み項目を除外（v2.1.348・UserPromptSubmit attachments・Decepticon・heygen/hyperframes・mattpocock/skills・Claude Desktop 設定廃止警告・他）
+</div>
+
+<!-- ========== 🟢 即使う ========== -->
+<div class="section-title">
+  🟢 即使う <span class="badge badge-green">3件</span>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">
+      Claude Code v2.1.349 — サブエージェント並列数デフォルト 20→64 に引き上げ
+    </a>
+  </div>
+  <div class="card-desc">
+    <code>CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS</code> のデフォルトが従来の 20 から 64 に変更（メモリ 4GB 以下の環境は 32）。tooling-update-watch のような複数エージェントを同時展開するルーティンや、ワークフロー系タスクの実行時間が設定変更なしに最大 3× 短縮される可能性がある。上限を元の 20 に戻したい場合は <code>CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS=20</code> を環境変数に追加するだけ。
+  </div>
+  <div class="card-verdict">
+    → <code>claude --version</code> で 2.1.349 以上を確認。設定変更不要で自動適用される。次回大規模マルチエージェントタスクの速度を計測してみると効果が分かる。
+  </div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">
+      Claude Code v2.1.349 — Claude Platform プラグイン追加・クラッシュ後の重複実行バグ修正
+    </a>
+  </div>
+  <div class="card-desc">
+    2つの変更が入った。① 新しいビルトインプラグイン「Claude Platform」が追加され、ターミナルセッション中に Claude API ドキュメントをその場で検索できる（Pro/Max/Ultra、インタラクティブセッション限定）。<code>/plugin</code> でオン/オフ切り替え可能。② Claude Code がクラッシュした後、同じコマンドや編集が自動で再実行されてしまうバグが修正された。クラッシュ復帰時に「すでに実行済みかもしれない」とモデルに伝えるようになった。
+  </div>
+  <div class="card-verdict">
+    → claude-api スキルを呼ぶ前に API の仕様をインラインで確認できるようになる。クラッシュ後に「同じコマンドが2回走った」問題が出ていた場合はこのバージョンで解消。<code>claude update</code> で即適用可能。
+  </div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title">
+    <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">
+      shanraisshan/claude-code-best-practice（GitHub Trending 71K stars、今日 753 stars）
+    </a>
+  </div>
+  <div class="card-desc">
+    "vibe coding から agentic engineering へ" をテーマにした Claude Code 実践ガイド集（HTML）。CLAUDE.md の書き方・Skills の設計・マルチエージェントパターンなどを具体例で解説している。今日の Trending 上位に急浮上したことで注目度が急上昇している。
+  </div>
+  <div class="card-verdict">
+    → CLAUDE.md や Skills をゼロから見直したいときの参照先として今日ブックマーク。自分の運用と比較して抜け漏れを発見できる可能性がある。
+  </div>
+</div>
+
+<!-- ========== 💰 課金価値 ========== -->
+<div class="section-title">
+  💰 課金価値 <span class="badge badge-blue">0件</span>
+</div>
+<p class="none-note">該当なし（今回の新着はすべて既存プランの機能拡張・無料アップデートの範囲）</p>
+
+<!-- ========== 🟡 様子見 ========== -->
+<div class="section-title">
+  🟡 様子見 <span class="badge badge-yellow">3件</span>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">
+      Claude Code v2.1.349 — MCP イベント購読ベータ（Pro/Max/Ultra オプトイン）
+    </a>
+  </div>
+  <div class="card-desc">
+    MCP サーバーからのイベントをサブスクライブして受け取れるオプトインベータが追加された（Pro/Max/Ultra 限定）。将来的には「MCP サーバーからのイベントをトリガーに自動処理を起動する」設計が可能になる。まだベータ段階で API 仕様が変わる可能性がある。
+  </div>
+  <div class="card-verdict">
+    → tooling-update-watch ルーティンのイベント駆動化に将来使えそう。今すぐ設計を変える必要はなく、安定化を待ってから評価する。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://www.anthropic.com/news" target="_blank" rel="noopener">
+      Anthropic: Model Hardware Standard — Arm・HHMI Janelia と連携拡張（Dec 16）
+    </a>
+  </div>
+  <div class="card-desc">
+    AI エージェントが物理デバイスを操作するための標準規格「Model Hardware Standard (MHS)」が Arm および HHMI Janelia と連携して拡張される。現時点では研究・産業向けで個人開発の日常に直結はしない。ただし将来のエージェント型ハードウェア自動化（ラボ機器・製造ラインなど）の基盤として重要な動き。
+  </div>
+  <div class="card-verdict">
+    → 今すぐ使える機能ではないが、エージェントが物理世界を操作する方向への布石として記録しておく価値あり。
+  </div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title">
+    <a href="https://getcoai.com/news/zencoder-challenges-github-copilot-with-ai-agents-that-work-in-your-existing-dev-tools" target="_blank" rel="noopener">
+      Zencoder: 既存 dev 環境で動く次世代 AI コーディングエージェント（Dec 10）
+    </a>
+  </div>
+  <div class="card-desc">
+    既存エディタ（VS Code・JetBrains など）の中で動き、コーディングとユニットテスト生成を自動化するエージェント型ツール。GitHub Copilot への対抗ポジション。
+  </div>
+  <div class="card-verdict">
+    → Claude Code でカバーできる範囲と大きく重なる。MAX プラン定額運用中なら切り替えコスト > メリット。エディタ統合を重視する別ユーザーへの紹介なら検討価値あり。
+  </div>
+</div>
+
+<!-- ========== 🚫 罠 ========== -->
+<div class="section-title">
+  🚫 罠 <span class="badge badge-gray">1件</span>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title">
+    <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">
+      Claude Code v2.1.349 — サンドボックス挙動の破壊的変更（alias・ネットワークプロンプト）
+    </a>
+  </div>
+  <div class="card-desc">
+    2つのサンドボックス挙動が変わった。① サンドボックスモードが空フォルダでシェル startup を実行するようになり、プロジェクトローカルの alias や関数が読み込まれなくなった（macOS・Linux）。② サンドボックスのネットワーク接続プロンプトが「即失敗」動作に変更され、ターン後にカードが表示されるようになった（<code>Ctrl+X O</code> で1回許可、<code>Ctrl+X Y</code> で常時許可）。
+  </div>
+  <div class="card-verdict">
+    → <code>.claude/settings.json</code> で alias 系フックや sandbox 設定を使っている場合は <code>v2.1.349</code> に上げる前に動作確認必須。alias が突然効かなくなる可能性がある。
+  </div>
+</div>
+
+<div class="failed-sources">
+  ⚠️ 取得失敗ソース: obsidian.md（このセッションのネットワーク設定で到達不可）
+</div>
+
+</body>
+</html>
