@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-18</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-18</h1>
+<div class="meta">
+  取得日: 2026-12-18 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-16〜12-18）／
+  ソース: Claude Code GitHub Releases · Anthropic News · GitHub Trending · WebSearch ／
+  重複除去: 2026-12-15〜17 掲載済み項目を除外（v2.1.349・MCPイベント購読・Decepticon・mattpocock/skills・obra/superpowers・claude-code-best-practice・Model Hardware Standard・Zencoder 他）
+</div>
+
+<div class="section-title">🟢 即使う <span class="badge badge-green">2件</span></div>
+
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.352 — <code>claude -p</code> の「回答が途中で切れる／空になる」バグ修正</a></div>
+  <div class="card-desc">返答が thinking で終わったとき、<code>claude -p</code>（非対話モード）が回答を一部しか返さない／何も返さない不具合が修正された。あわせて、npm 更新でダウンロードが途中切断されると動いていた install が壊れる問題も修正。</div>
+  <div class="card-verdict">→ routine や GSC 自動化など <code>claude -p</code> で回している処理の「たまに空出力」はこれが原因だった可能性大。<code>claude update</code> で今日上げる。</div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.352 — <code>claude purge</code> が似た名前のプロジェクトのセッションを消すバグ修正</a></div>
+  <div class="card-desc"><code>my-app</code> を purge すると <code>my_app</code> のセッションまで削除されていた。パスが似たプロジェクトが対象外のセッションを巻き込まなくなった。</div>
+  <div class="card-verdict">→ portfolio / masatoman.net / 軸A モノレポなど似た名前の repo を持つ運用なら、purge する前に必ず 2.1.352 へ。それまでは purge を使わないのが安全。</div>
+</div>
+
+<div class="section-title">💰 課金価値 <span class="badge badge-blue">0件</span></div>
+<p class="none-note">該当なし（今回の新着に有料で時間対効果が出るものなし）</p>
+
+<div class="section-title">🟡 様子見 <span class="badge badge-yellow">3件</span></div>
+
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.352 — <code>/code-review --stack</code>（積み上げブランチを一括レビュー）</a></div>
+  <div class="card-desc">ブランチと、その下に積まれたブランチをまとめて1回でレビュー。<code>--comment</code> 併用で各指摘がそれぞれのブランチの PR に投稿される。</div>
+  <div class="card-verdict">→ 現状 main 直 push 運用なので出番は少ない。ブランチ積み上げ開発を始めたら再評価。</div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener">google-gemini/gemini-skills（Trending、今日 +265 stars）</a></div>
+  <div class="card-desc">Gemini API / SDK 向けのスキル集。Claude Code の Skills と同じ「再利用可能な手順書」の発想が他社にも広がっていることを示す。</div>
+  <div class="card-verdict">→ Gemini を使っていないので今は不要。Skills 設計の参考として眺めるだけで十分。</div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic: Claude Conjectures（Dec 17）— 公開生物データからパターン探索、最大 $100M の助成</a></div>
+  <div class="card-desc">Claude が公開の生物学データを調べて見つけた有望な仮説を共有し、研究向けに最大 1 億ドルの助成を行う取り組み。</div>
+  <div class="card-verdict">→ 個人開発の運用には直接関係なし。「Claude の自律探索が成果物になる」事例として、AI に任せる設計の記事ネタには使える。</div>
+</div>
+
+<div class="section-title">🚫 罠 <span class="badge badge-gray">3件</span></div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/openai/plugins" target="_blank" rel="noopener">openai/plugins（Trending、今日 +1,248 stars）</a></div>
+  <div class="card-desc">OpenAI のプラグイン repo。説明はタイトルのみで、何が入っているか一覧からは判断できない。</div>
+  <div class="card-verdict">→ スター急増に釣られない。Claude Code 運用に入れる理由がなく、他社エコシステムのロックイン導線になる。</div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/Zaneris/passenger" target="_blank" rel="noopener">Zaneris/passenger（C#/.NET 向け無料 IDE + AI エージェント用ツール）</a></div>
+  <div class="card-desc">AI コーディングエージェントが使える道具を備えた .NET 専用 IDE。</div>
+  <div class="card-verdict">→ スタックが Next.js / TypeScript 中心で .NET を使わないため無関係。IDE 乗り換えコストだけ発生する。</div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.352 — <code>pluginRedirects</code> 管理設定 / Google Cloud 上の fast mode</a></div>
+  <div class="card-desc">組織が社内 marketplace の審査済みプラグインへ誘導する管理者向け設定と、Google Cloud 経由の Claude Models での <code>/fast</code>。</div>
+  <div class="card-verdict">→ どちらも組織管理者／GCP 経由利用者向け。MAX 定額の個人運用には効かない。期待して設定を探さない。</div>
+</div>
+
+<div class="failed-sources">
+  取得失敗ソース: obsidian.md/changelog（ネットワーク許可外で名前解決失敗）、anthropic.com/news/claude-conjectures（404、一覧ページの要約のみ使用）。docs.claude.com は platform.claude.com → GitHub CHANGELOG へリダイレクトし本文取得不可のため、GitHub Releases を一次情報とした。
+</div>
+
+</body>
+</html>
