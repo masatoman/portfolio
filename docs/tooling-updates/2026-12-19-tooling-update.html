@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-19</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-19</h1>
+<div class="meta">
+  取得日: 2026-12-19 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-17〜12-19）／
+  ソース: Claude Code GitHub Releases · Anthropic News · GitHub Trending · WebSearch ／
+  重複除去: 2026-12-16〜18 掲載済み項目を除外（v2.1.352 の各項目・Claude Conjectures・Model Hardware Standard・openai/plugins・gemini-skills・mattpocock/skills・obra/superpowers・claude-code-best-practice 他）
+</div>
+
+<div class="section-title">🟢 即使う <span class="badge badge-green">2件</span></div>
+
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.353 — Opus 5 で auto mode が「安全チェック失敗」を理由に一部アクションを拒否する不具合を修正</a></div>
+  <div class="card-desc">Opus 5 使用時、auto mode が安全チェックの失敗で一部の操作を誤って deny していた問題が直った。</div>
+  <div class="card-verdict">→ 無人で回す routine（tooling-update-watch など）が「たまに特定ステップだけ止まる」原因の候補。<code>claude update</code> で今日上げて、止まっていた routine を1回回し直す。</div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.353 — <code>claude -p --output-format json</code> に <code>earlier_results</code> フィールド追加</a></div>
+  <div class="card-desc">バックグラウンド作業が追加ターンを起こしたとき、それ以前のターンの回答が <code>earlier_results</code> に入って返る。</div>
+  <div class="card-verdict">→ <code>claude -p</code> の JSON をパースして GSC 自動化や記事サイクルに繋いでいるなら、最終ターンだけ読んで途中の回答を取りこぼす事故が防げる。パース側で拾う1行を足すだけ。</div>
+</div>
+
+<div class="section-title">💰 課金価値 <span class="badge badge-blue">0件</span></div>
+<p class="none-note">該当なし（今回の新着に有料で時間対効果が出るものなし）</p>
+
+<div class="section-title">🟡 様子見 <span class="badge badge-yellow">2件</span></div>
+
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.353 — MCP サーバー由来の Skills が正式版（GA）</a></div>
+  <div class="card-desc">MCP サーバーが配る Skills を Claude Code がそのまま使えるようになった。</div>
+  <div class="card-verdict">→ 新規 MCP 連携を増やさない方針なので今は入れない。既存 MCP（Supabase 等）が Skills を配り始めたら再評価。</div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener">fastrepl/anarlog（Trending、約1.0万 stars）— ローカル完結の AI 議事録ノート</a></div>
+  <div class="card-desc">Granola 代替を謳う、オープンソースでローカルファースト（Rust 製）の会議メモ。</div>
+  <div class="card-verdict">→ 会議が少ない個人開発では出番が薄い。録音→要約を自前で組みたくなった時の参考実装として保留。</div>
+</div>
+
+<div class="section-title">🚫 罠 <span class="badge badge-gray">2件</span></div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">Leonxlnx/cinetic（Trending、今日 +677 stars）— コードから「ローンチ映像」を生成</a></div>
+  <div class="card-desc">コーディングエージェントを監督役に、コードでシネマティックな動画／モーションを作る TypeScript ツール。</div>
+  <div class="card-verdict">→ 実験ログ運用に動画は不要。星の急増に釣られて映像制作の沼に入ると、記事サイクルが止まる。</div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.353 — Opus 4.1 の廃止警告（Bedrock は 2027-01-08 に廃止）</a></div>
+  <div class="card-desc">Opus 4.1 を Bedrock で使っている場合の廃止予告が表示されるようになった。Vertex では 2026-09-14 に廃止済み。</div>
+  <div class="card-verdict">→ MAX 定額の個人運用で Bedrock／Vertex 経由は使っていないので無関係。警告が出ても対応不要。</div>
+</div>
+
+<div class="failed-sources">
+  取得失敗ソース: obsidian.md/changelog（ネットワーク許可外で名前解決失敗）。docs.claude.com の release notes は直接取得せず GitHub Releases を一次情報とした。WebSearch の「新着 AI コーディングツール」は今週付の該当なし。
+</div>
+
+</body>
+</html>
