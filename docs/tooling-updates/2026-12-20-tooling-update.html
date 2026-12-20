@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-20</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+<h1>効率厨A feed 2026-12-20</h1>
+<div class="meta">
+  取得日: 2026-12-20 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-18〜12-20）／
+  ソース: Claude Code CHANGELOG・GitHub Releases · Anthropic News · GitHub Trending · WebSearch ／
+  重複除去: 12-17〜19 掲載済み項目を除外（v2.1.349/352/353 の既掲項目、Claude Conjectures、Model Hardware Standard、anarlog、cinetic、gemini-skills、mattpocock/skills 他）。v2.1.353 は未掲の修正のみ拾った
+</div>
+
+<div class="section-title">🟢 即使う <span class="badge badge-green">3件</span></div>
+
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Claude Code v2.1.353 — Bash の <code>find -prune -delete</code> が除外フォルダのファイルまで消す事故を修正（以後は実行拒否）</a></div>
+  <div class="card-desc">除外したはずのフォルダ内のファイルを <code>find</code> が削除してしまう問題が直り、該当コマンドは拒否されるようになった（macOS/Linux）。</div>
+  <div class="card-verdict">→ 無人 routine が「古いファイル掃除」で <code>find ... -delete</code> を書く場面（docs/ 配下や一時ファイルの整理）で、除外したつもりの repo ファイルが消える事故を防げる。<code>claude update</code> で今日上げる。</div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Claude Code v2.1.353 — <code>/rewind</code> と @メンション後の保存内容が上書きされる不具合を修正</a></div>
+  <div class="card-desc"><code>/resume</code> 後の <code>/rewind</code> が前の会話の編集ファイルを上書き・削除する問題、@で一部行を指定した小ファイルに Claude が保存済みの手編集を上書きする問題が直った。</div>
+  <div class="card-verdict">→ 記事原稿や CLAUDE.md を手で直しながら Claude にも触らせる運用なら、手編集が消える事故の元が潰れる。resume → rewind を使う人は特に今日上げる。</div>
+</div>
+
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Claude Code v2.1.353 — <code>sleep</code> / <code>browser_wait_for</code> の直後のツール呼び出しが待機前に走る問題を修正</a></div>
+  <div class="card-desc">短い待機の後に並べたツール呼び出しが、待機が終わる前に実行され、古いページやファイルを Claude に見せていた。</div>
+  <div class="card-verdict">→ Playwright で画面確認する routine や、生成待ちのファイルを読む自動化で「たまに古い結果で判定する」原因の候補。判定がブレた routine を更新後に1回回し直す。</div>
+</div>
+
+<div class="section-title">💰 課金価値 <span class="badge badge-blue">0件</span></div>
+<p class="none-note">該当なし（今回の新着に有料で時間対効果が出るものなし）</p>
+
+<div class="section-title">🟡 様子見 <span class="badge badge-yellow">2件</span></div>
+
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Claude Code v2.1.353 — <code>ctrl+x d</code>: 止まった許可プロンプトを拒否して次へ進む</a></div>
+  <div class="card-desc">ブロックされたサイトやコマンドを一発で deny し、次のプロンプトへ進めるショートカット。</div>
+  <div class="card-verdict">→ 対話で触る時間が短い定額・自動運用寄りの現状では節約は小さい。許可待ちで詰まる場面が増えたら覚える。</div>
+</div>
+
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic: Expanding our safeguards on AI research（Dec 18）</a></div>
+  <div class="card-desc">次の Opus モデルについて、Claude が LLM 研究開発を加速しすぎないよう、事前学習研究をブロックする方針を発表。</div>
+  <div class="card-verdict">→ 今日の運用には影響なし。「AI に任せる範囲をどこで区切るか」の実験ログ記事に使える題材として保留。</div>
+</div>
+
+<div class="section-title">🚫 罠 <span class="badge badge-gray">3件</span></div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://letsdatascience.com/news/cohere-launches-north-code-enterprise-ai-coding-platform-31b38423" target="_blank" rel="noopener">Cohere North Code（Dec 17）— 企業向け AI コーディング基盤</a></div>
+  <div class="card-desc">コーディングエージェント、PR のセキュリティレビュー、中央ガバナンスをまとめた法人向け製品。料金非公開、オンプレは 2027 年。</div>
+  <div class="card-verdict">→ 個人の MAX 定額運用に入れる理由がない。法人契約前提で、乗り換えるとロックインだけ増える。（出典は単一メディアのみ、公式未確認）</div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank" rel="noopener">sickn33/agentic-awesome-skills（Trending）— 3,800 超のスキル詰め合わせ</a></div>
+  <div class="card-desc">Claude Code / Codex / Cursor / Gemini CLI 向けの汎用スキル集。</div>
+  <div class="card-verdict">→ 数が多いほど選別コストと、読み込ませる文脈の無駄が増える。自分の CLAUDE.md と Skills を磨く方が効く。丸ごと入れない。</div>
+</div>
+
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/0x4m4/hexstrike-ai" target="_blank" rel="noopener">0x4m4/hexstrike-ai（Trending）— 150 超のセキュリティツールを AI に実行させる MCP サーバー</a></div>
+  <div class="card-desc">AI エージェントから攻撃系ツール群を呼べる MCP サーバー。</div>
+  <div class="card-verdict">→ 新規 MCP を増やさない方針に反し、権限も過大。実験ログの題材にもならず、入れる利点がない。</div>
+</div>
+
+<div class="failed-sources">
+  取得失敗ソース: obsidian.md/changelog（ネットワーク許可外で名前解決失敗）。docs.claude.com は GitHub CHANGELOG へリダイレクトされたため、CHANGELOG.md（raw）を一次情報とした。今日付の新リリース（v2.1.354 以降）は未確認。WebSearch「個人開発 AI ツール 新着」は当日付の該当なし。
+</div>
+
+</body>
+</html>
