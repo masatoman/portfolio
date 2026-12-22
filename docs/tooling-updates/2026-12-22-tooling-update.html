@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-22</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>効率厨A feed 2026-12-22</h1>
+<div class="meta">
+  取得日: 2026-12-22 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-20〜12-22）／
+  ソース: Claude Code GitHub Releases · Claude Code release notes (platform.claude.com) · Anthropic News · GitHub Trending · WebSearch ／
+  重複除去: 12-19〜21 掲載済み項目（v2.1.352/353 関連・VoiceStudio・jcode・knolo-core 等）を除外
+</div>
+
+<div class="section-title">🟢 即使う <span class="badge badge-green">2件</span></div>
+<div class="card card-green">
+  <div class="card-title"><a href="https://www.anthropic.com/news/claude-opus-5-6" target="_blank" rel="noopener">Claude Opus 5.6 / Sonnet 5.6 登場（v2.1.354）— Max は 12/21〜1/3 に利用上限 最大2倍</a></div>
+  <div class="card-desc">Opus 5.6（Terminal-Bench 4.1 で 73.0%、5.5 は 69.2%）と Sonnet 5.6 が全有料プランで利用可。API 価格は 5.5 と同じ。Claude Code では既定モデルが 5.6 に切り替わり、思考は常時オン。Max は 12/21〜1/3（PT 16:00）まで上限2倍。</div>
+  <div class="card-verdict">→ 今日から routine と記事サイクルが 5.6 で動く。定額なので追加費用なし、しかも2倍枠が1/3まで続くため、重い一括処理（記事リライト・GSC 分析）をこの期間に寄せる好機。注意: 5.5 で保存した <code>/effort</code> と auto-compact 設定は引き継がれず medium から始まるので、<code>/effort</code> と <code>/autocompact</code> を入れ直す。挙動が合わなければ <code>/model claude-opus-5-5</code> で戻せる。</div>
+</div>
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.354 — auto memory の MEMORY.md が 200 行 / 25KB を超えると警告</a></div>
+  <div class="card-desc">MEMORY.md が肥大化するとエラーでなく警告が出るようになった。</div>
+  <div class="card-verdict">→ メモリ索引が 40 件超のこの運用では、読み込みが切り詰められているサインに気づける。警告が出たら古い項目を別ファイルへ分離して索引を短く保つ。設定変更は不要で、今日から効く。</div>
+</div>
+
+<div class="section-title">💰 課金価値 <span class="badge badge-blue">0件</span></div>
+<div class="card card-gray"><div class="card-desc">該当なし。</div></div>
+
+<div class="section-title">🟡 様子見 <span class="badge badge-yellow">3件</span></div>
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.354 — <code>sandbox.filesystem.ask</code>（指定パスはプロンプト承認まで開けない）</a></div>
+  <div class="card-desc">サンドボックス内コマンドが触れるパスを、承認制にできる新設定。</div>
+  <div class="card-verdict">→ 無人 routine では承認プロンプトに答える人がおらず止まる。手元の対話セッションで機密ファイルを守りたくなったら足す。今は不要。</div>
+</div>
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.354 — ローカルファイルをコネクタへ送信／コネクタのファイルを保存</a></div>
+  <div class="card-desc">Drive や Slack 等のコネクタに対応していれば、ファイルを直接送受信できる。初回はコネクタごとに確認が入る。</div>
+  <div class="card-verdict">→ レポートを Drive に置く場面では便利だが、現状の「repo に HTML を commit」で完結している。共有先が増えたら検討。</div>
+</div>
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/MengTo/Skills" target="_blank" rel="noopener">MengTo/Skills（Trending、デザイナー向け agent skills 集）</a></div>
+  <div class="card-desc">デザイン/ビルド系の Skills をまとめた repo（約 1.2 万 stars、今日 +505）。</div>
+  <div class="card-verdict">→ 記事サイクルに UI 制作工程はなく直接の用途がない。Skills の書き方の参考に眺める程度。入れるなら必要な1本だけ。</div>
+</div>
+
+<div class="section-title">🚫 罠 <span class="badge badge-gray">2件</span></div>
+<div class="card card-gray">
+  <div class="card-title"><a href="https://www.anthropic.com/news/claude-opus-5-6" target="_blank" rel="noopener">Opus 5.6 fast mode（$8 / $40 per Mtok、最大2.5倍速）</a></div>
+  <div class="card-desc">高速出力モード。現状は Google Cloud 提供で、Claude Platform は「近日」。</div>
+  <div class="card-verdict">→ API 従量課金の話で、MAX 定額運用には関係しない。定期実行 routine は速度より完走が大事なので不要。</div>
+</div>
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener">affaan-m/ECC（Trending、約 32.6 万 stars）— エージェント基盤の最適化一式</a></div>
+  <div class="card-desc">Claude Code・Codex 等向けに skills・memory・security をまとめて入れる harness。</div>
+  <div class="card-verdict">→ 星の多さに釣られて入れると、自前の CLAUDE.md・Skills・routine と二重管理になり、何が効いているか分からなくなる。必要な個別アイデアだけ盗む方が安全。</div>
+</div>
+
+<div class="failed-sources">
+  取得失敗ソース: obsidian.md/changelog（ネットワーク許可外で名前解決失敗）。docs.claude.com は platform.claude.com へ 301 リダイレクトされたため取得せず、GitHub Releases と Anthropic News を一次情報とした。「new AI coding tool launch this week」の WebSearch は古い記事ばかりで当日分なし。
+</div>
+
+</body>
+</html>
