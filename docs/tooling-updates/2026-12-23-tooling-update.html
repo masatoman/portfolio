@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-23</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+<h1>効率厨A feed 2026-12-23</h1>
+<div class="meta">
+  取得日: 2026-12-23 (JST 09:00) ／ 対象期間: 直近 ~2日（2026-12-21〜12-23）／
+  ソース: Claude Code GitHub Releases · Anthropic News · GitHub Trending · WebSearch ／
+  重複除去: 12-20〜22 掲載済み項目（Opus/Sonnet 5.6・auto memory 警告・sandbox.filesystem.ask・コネクタ送受信・fast mode・MengTo/Skills・ECC・jcode 等）を除外
+</div>
+
+<div class="section-title">🟢 即使う <span class="badge badge-green">2件</span></div>
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.354 — <code>claude -p</code> の不具合修正（JSON スキーマ出力・バックグラウンド subagent・終了コード）</a></div>
+  <div class="card-desc">非対話モード <code>claude -p</code> まわりで、JSON スキーマ指定の出力、バックグラウンド subagent、終了コードの不具合が直った。</div>
+  <div class="card-verdict">→ routine や GSC 自動化を <code>claude -p</code> で回しているなら、失敗しても終了コード 0 で気づけない／JSON が崩れる問題が減る。今日 <code>claude update</code> して、夜間ジョブの終了コード監視を入れ直す価値あり。</div>
+</div>
+<div class="card card-green">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener">Claude Code v2.1.354 — Shift+↑/↓ で effort をその場で切替（5.6 系のみ）</a></div>
+  <div class="card-desc">5.6 モデルで effort（思考量）をショートカットで上げ下げできる。既定は medium から開始。</div>
+  <div class="card-verdict">→ 5.6 は medium 始まりなので、記事のリライトや設計相談など重い場面だけ Shift+↑ で上げ、定型作業は下げる使い分けが <code>/effort</code> 入力なしでできる。定額枠の節約にもなる。</div>
+</div>
+
+<div class="section-title">💰 課金価値 <span class="badge badge-blue">0件</span></div>
+<div class="card card-gray"><div class="card-desc">該当なし。</div></div>
+
+<div class="section-title">🟡 様子見 <span class="badge badge-yellow">1件</span></div>
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.356" target="_blank" rel="noopener">Claude Code v2.1.355 / v2.1.356（12/22）— 「バグ修正と安定性向上」のみ</a></div>
+  <div class="card-desc">リリースノートに具体的な変更点の記載がない小刻みなパッチ。</div>
+  <div class="card-verdict">→ 中身が読めないので判断材料なし。<code>claude update</code> で自動的に入るため意識して何かする必要はなく、異常が出たときだけ疑えばよい。</div>
+</div>
+
+<div class="section-title">🚫 罠 <span class="badge badge-gray">2件</span></div>
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener">NVIDIA/NOCA（Trending、本日 +2,518 stars）— デスクトップ/ブラウザ/ターミナルを操作する computer-use エージェント</a></div>
+  <div class="card-desc">リポジトリ自身が「研究者向けの実験的ツールキット」と説明。NVIDIA OpenShell のサンドボックス、操作対象の VM（Multipass か SSH 先）、OpenAI 互換のモデルエンドポイントが必要。</div>
+  <div class="card-verdict">→ MAX 定額で回している運用に、別途モデル API とサンドボックス基盤を足すだけの重さ。ブラウザ操作が要るなら Claude 側の既存手段で足りる。話題性に釣られて触ると半日溶ける。</div>
+</div>
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">alibaba/open-code-review（Trending）— Git diff を LLM エージェントでレビューする CLI</a></div>
+  <div class="card-desc">Apache-2.0。GitHub Actions 等の CI に組める。ただし Git 2.41 以上と、委譲モードを使わない限り LLM プロバイダの設定（API キー）が必要。</div>
+  <div class="card-verdict">→ API 直叩きを使わない方針とぶつかる。同じレビューは組み込みの <code>/code-review</code> で定額内に済むので、入れる理由がない。</div>
+</div>
+
+<div class="failed-sources">
+  取得失敗ソース: obsidian.md/changelog（ネットワーク許可外で名前解決失敗）。docs.claude.com は未取得（12-22 時点で platform.claude.com へリダイレクトのため GitHub Releases と Anthropic News を一次情報とした）。v2.1.354 の本文は GitHub 側で途中までしか取得できず、記載は取得できた範囲。Anthropic News の 12/21 記事（憲法更新・アラインメント報告・自己改善の速度制限）は日常運用に直結しないため掲載せず。
+</div>
+</body>
+</html>
