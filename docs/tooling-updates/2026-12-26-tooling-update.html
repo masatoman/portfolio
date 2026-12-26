@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>効率厨A feed 2026-12-26</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d2e;
+      --border: #2d3148;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --green-bg: #052e16;
+      --green-border: #166534;
+      --yellow: #eab308;
+      --yellow-bg: #1c1a07;
+      --yellow-border: #713f12;
+      --blue: #3b82f6;
+      --blue-bg: #0a1628;
+      --blue-border: #1e3a5f;
+      --gray: #94a3b8;
+      --gray-bg: #1e2030;
+      --gray-border: #374151;
+      --urgent: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      padding: 24px 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .badge-green  { background: rgba(34,197,94,.15);  color: var(--green); }
+    .badge-yellow { background: rgba(234,179,8,.15);  color: var(--yellow); }
+    .badge-blue   { background: rgba(59,130,246,.15); color: var(--blue); }
+    .badge-gray   { background: rgba(148,163,184,.12); color: var(--gray); }
+    .card {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card-green  { background: var(--green-bg);  border: 1px solid var(--green-border); }
+    .card-yellow { background: var(--yellow-bg); border: 1px solid var(--yellow-border); }
+    .card-blue   { background: var(--blue-bg);   border: 1px solid var(--blue-border); }
+    .card-gray   { background: var(--gray-bg);   border: 1px solid var(--gray-border); }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover { text-decoration: underline; }
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card-verdict {
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+    .card-green  .card-verdict { color: var(--green); }
+    .card-yellow .card-verdict { color: var(--yellow); }
+    .card-blue   .card-verdict { color: var(--blue); }
+    .card-gray   .card-verdict { color: var(--gray); }
+    .none-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-style: italic;
+      padding: 10px 0 0 4px;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-family: 'SF Mono', 'Fira Mono', monospace;
+    }
+    .failed-sources {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    table{display:block;overflow-x:auto;max-width:100%}
+  </style>
+</head>
+<body>
+<h1>効率厨A feed 2026-12-26</h1>
+<div class="meta">取得日: 2026-12-26（JST 09:00） / 対象期間: 2026-12-24〜12-26 / ソース: GitHub Releases・Anthropic News・GitHub Trending・WebSearch（直近3日の既掲載分は除外）</div>
+
+<div class="section-title">🟢 即使う <span class="badge badge-green">0件</span></div>
+<div class="card card-gray"><div class="card-desc">該当なし。Claude Code 新リリースは v2.1.357/358 のみで掲載済み、Anthropic 公式 news も 12/21 以降の新規なし。</div></div>
+
+<div class="section-title">💰 課金価値 <span class="badge badge-blue">0件</span></div>
+<div class="card card-gray"><div class="card-desc">該当なし。</div></div>
+
+<div class="section-title">🟡 様子見 <span class="badge badge-yellow">2件</span></div>
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/pydantic/monty" target="_blank" rel="noopener">pydantic/monty（Trending、約10.2k stars）— AI 生成 Python を 1ms 未満で起動する Rust 製サンドボックス</a></div>
+  <div class="card-desc">ファイル・環境変数・ネットワークが存在しない環境で Python を動かし、渡した関数だけ外に出せる。Python / JS / Rust から使える（MIT）。Claude / MCP との連携は README に記載なし。</div>
+  <div class="card-verdict">→ 自分で「AI が書いたコードを安全に実行する自作エージェント」を組む時に効く部品。今の Claude Code + routine 運用には組み込み先がないので、実行環境を自作する案件が出たら再訪。</div>
+</div>
+<div class="card card-yellow">
+  <div class="card-title"><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">thesysdev/openui（Trending）— 生成 UI のオープン標準</a></div>
+  <div class="card-desc">LLM が画面をその場で組み立てる前提の仕様。Trending の説明文のみ確認、詳細は未精査。</div>
+  <div class="card-verdict">→ 記事サイクル・GSC 自動化には接点がない。UI を LLM に生成させるプロダクトを作る時に思い出せば十分。</div>
+</div>
+
+<div class="section-title">🚫 罠 <span class="badge badge-gray">2件</span></div>
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon（Trending、約18.0k stars）— AI ニュースを収集・採点して日次ブリーフにするセルフホスト型</a></div>
+  <div class="card-desc">HN / RSS / Reddit / GitHub などを集め、重複除去と採点を LLM で行い、Markdown・GitHub Pages・メール・Slack に配信。Python 3.11.5+ または Docker で動かし、LLM の API キーが必須（例は OpenAI / Gemini）。</div>
+  <div class="card-verdict">→ 定額運用と衝突する。API キー課金が前提で、この日次フィードが既にやっていることの二重化になる。Max 定額で回す routine の方が安い。</div>
+</div>
+<div class="card card-gray">
+  <div class="card-title"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">0x0funky/agent-sprite-forge（Trending）— 2D ゲームアート生成のエージェントスキル</a></div>
+  <div class="card-desc">キャラ・アニメーション・マップ・ブラウザゲームを生成するスキル群。</div>
+  <div class="card-verdict">→ 今のスタック（記事サイクル・自動化）と無関係。Trending の勢いに釣られて入れても使う場面がない。</div>
+</div>
+
+<div class="failed-sources">取得失敗ソース: obsidian.md/changelog（ネットワーク許可外のため名前解決不可）。<br>補足: docs.claude.com は platform.claude.com へ 301 リダイレクトされ未取得。Claude Code の新リリースは GitHub Releases で確認（v2.1.357/358 は掲載済み）。</div>
+</body>
+</html>
