@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState } from "react";
 import boxImage from "@/assets/omikuji-box.webp";
 import { S } from "@/lib/strings";
+import { Sprig } from "./Sprig";
 import type { OmikujiResult } from "@/lib/types";
 import { detectMotionSupport, requestMotionPermission, useShake, type MotionSupport } from "@/lib/useShake";
 
@@ -179,6 +180,10 @@ export default function OmikujiApp() {
   return (
     <main className="shell">
       <section className={`top${drawing ? " draw" : ""}`} aria-labelledby="app-title" data-phase={phase}>
+        <div className="top-ornament" aria-hidden="true">
+          <Sprig flip />
+          <Sprig />
+        </div>
         <h1 id="app-title" className="top-title">
           {S.appTitle}
         </h1>
@@ -186,11 +191,13 @@ export default function OmikujiApp() {
           {year}
         </p>
         <div className="stage">
+          <Sprig className="stage-sprig stage-sprig-left" flip />
+          <Sprig className="stage-sprig stage-sprig-right" />
           <img
             key={wiggle?.key ?? 0}
             src={boxImage.src}
-            width={220}
-            height={220}
+            width={308}
+            height={308}
             alt={S.boxAlt}
             fetchPriority="high"
             decoding="async"

@@ -151,7 +151,7 @@ img {
 .top {
   background: var(--paper);
   border-radius: 24px;
-  padding: var(--s7) var(--s5) var(--s5);
+  padding: var(--s5) var(--s5) var(--s5);
   text-align: center;
   box-shadow: 0 1px 0 rgba(53, 44, 41, 0.06);
 }
@@ -185,13 +185,14 @@ img {
 }
 .stage {
   position: relative;
-  width: 220px;
-  height: 220px;
-  margin: var(--s5) auto var(--s4);
+  width: min(308px, 100%);
+  aspect-ratio: 1;
+  margin: var(--s4) auto var(--s3);
 }
 .box {
-  width: 220px;
-  height: 220px;
+  position: relative;
+  width: 100%;
+  height: auto;
   transform-origin: 50% 85%;
 }
 .box.wiggle-1 {
@@ -249,6 +250,66 @@ img {
 .help ul {
   margin: 0;
   padding-left: 1.2em;
+}
+
+/* ===== 本文を少し太く =====
+ * Yomogi は 1 ウェイトしかないため、 文字色で 0.35px の縁取りを足す (見出しの Mochiy には付けない) */
+.hint,
+.hint-sub,
+.help,
+.poem-line,
+.oracle,
+.row-text,
+.guardian-kicker,
+.guardian-message,
+.card-reading,
+.status,
+.disclaimer,
+.footnote,
+.text-btn {
+  -webkit-text-stroke: 0.35px currentColor;
+}
+
+/* ===== 飾りの小枝 ===== */
+.sprig {
+  display: block;
+  flex: none;
+}
+.sprig-flip {
+  transform: scaleX(-1);
+}
+.top-ornament {
+  display: flex;
+  justify-content: center;
+  gap: var(--s3);
+  height: 32px;
+  margin-bottom: var(--s1);
+}
+.stage-sprig {
+  position: absolute;
+  bottom: 14%;
+  width: 72px;
+  height: 36px;
+}
+.stage-sprig-left {
+  left: -6px;
+  transform: scaleX(-1) rotate(-18deg);
+}
+.stage-sprig-right {
+  right: -6px;
+  transform: rotate(-18deg);
+}
+.draw .stage-sprig {
+  opacity: 0.4;
+}
+.sprig-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+}
+.sprig-pair .sprig {
+  width: var(--sprig-w, 44px);
+  height: calc(var(--sprig-w, 44px) / 2);
 }
 
 /* ===== 抽選演出 (transform/opacity のみ) ===== */

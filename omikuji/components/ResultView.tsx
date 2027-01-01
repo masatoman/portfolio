@@ -5,6 +5,7 @@ import { animalImages } from "@/lib/animalImages";
 import { S } from "@/lib/strings";
 import type { OmikujiResult } from "@/lib/types";
 import { FortuneEffect } from "./Confetti";
+import { SprigPair } from "./Sprig";
 
 type ImageState =
   | { kind: "idle" }
@@ -151,7 +152,9 @@ export default function ResultView({
         <article className="card" aria-labelledby="fortune-heading">
           <div className="card-inner">
             <header className="card-head">
-              <p className="card-kind">{S.resultHeading}</p>
+              <p className="card-kind">
+                <SprigPair>{S.resultHeading}</SprigPair>
+              </p>
               <h1 id="fortune-heading" className="card-fortune" ref={headingRef} tabIndex={-1}>
                 {r.fortune.name}
               </h1>
@@ -215,7 +218,7 @@ export default function ResultView({
             <section className="guardian" aria-labelledby="guardian-name" data-testid="guardian">
               <p className="guardian-kicker">{S.guardianHeading}</p>
               <h2 id="guardian-name" className="guardian-name">
-                {r.animal.name}
+                <SprigPair size={40}>{r.animal.name}</SprigPair>
               </h2>
               <div className="guardian-figure">
                 {!imgFailed && (

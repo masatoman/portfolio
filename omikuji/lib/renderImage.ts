@@ -1,5 +1,6 @@
 import type { OmikujiResult } from "./types";
 import { S } from "./strings";
+import { drawSprig, SPRIG_W } from "./sprig";
 
 /**
  * 結果モデルから縦長 PNG を描く。 画面の DOM・スクロール位置・ビューポートには依存しない。
@@ -103,6 +104,9 @@ function build(ctx: Ctx, r: OmikujiResult, animal: HTMLImageElement | null, site
     c.fillStyle = INK;
     c.textAlign = "center";
     c.fillText(S.resultHeading, center, y + 26);
+    const hw = c.measureText(S.resultHeading).width / 2;
+    drawSprig(c, center - hw - 12 - SPRIG_W * 0.75, y + 5, 0.75, true);
+    drawSprig(c, center + hw + 12, y + 5, 0.75);
   });
   L.add(96, (c, y) => {
     c.font = `76px ${HEAD}`;
@@ -243,6 +247,9 @@ function build(ctx: Ctx, r: OmikujiResult, animal: HTMLImageElement | null, site
     c.fillText(S.guardianHeading, center, y + 40);
     c.font = `30px ${HEAD}`;
     c.fillText(r.animal.name, center, y + 82);
+    const aw = c.measureText(r.animal.name).width / 2;
+    drawSprig(c, center - aw - 12 - SPRIG_W * 0.7, y + 58, 0.7, true);
+    drawSprig(c, center + aw + 12, y + 58, 0.7);
     const imgY = y + 92;
     c.fillStyle = SOFT;
     c.beginPath();
@@ -337,6 +344,20 @@ export async function renderResultPng(r: OmikujiResult, opts: RenderOptions): Pr
   ctx.beginPath();
   ctx.roundRect(PAD + 4, PAD + 4, W - PAD * 2 - 8, height - PAD * 2 - 8, 6);
   ctx.stroke();
+
+  // 本文 (Yomogi) は画面と同じく細い縁取りで少し太く見せる
+  const fill = ctx.fillText.bind(ctx);
+  ctx.fillText = (text: string, x: number, y: number, maxWidth?: number) => {
+    fill(text, x, y, maxWidth);
+    if (ctx.font.includes("Yomogi")) {
+      ctx.save();
+      ctx.strokeStyle = ctx.fillStyle;
+      ctx.lineWidth = 0.45;
+      ctx.lineJoin = "round";
+      ctx.strokeText(text, x, y, maxWidth);
+      ctx.restore();
+    }
+  };
 
   for (const { y, op } of layout.ops) {
     ctx.save();
