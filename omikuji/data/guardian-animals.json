@@ -1,0 +1,142 @@
+[
+  {
+    "id": "capybara",
+    "name": "カピバラ",
+    "meaning": "穏やかさ",
+    "message": "焦らず、争わず、マイペースに。",
+    "image": "assets/guardian-animals/capybara.webp"
+  },
+  {
+    "id": "fox",
+    "name": "キツネ",
+    "meaning": "知恵",
+    "message": "違う角度から考えてみよう。",
+    "image": "assets/guardian-animals/fox.webp"
+  },
+  {
+    "id": "owl",
+    "name": "フクロウ",
+    "meaning": "洞察",
+    "message": "静かな時間にひらめきがある。",
+    "image": "assets/guardian-animals/owl.webp"
+  },
+  {
+    "id": "otter",
+    "name": "カワウソ",
+    "meaning": "遊び心",
+    "message": "面白そうなことを一つ試そう。",
+    "image": "assets/guardian-animals/otter.webp"
+  },
+  {
+    "id": "penguin",
+    "name": "ペンギン",
+    "meaning": "友情",
+    "message": "仲間との時間を楽しもう。",
+    "image": "assets/guardian-animals/penguin.webp"
+  },
+  {
+    "id": "rabbit",
+    "name": "ウサギ",
+    "meaning": "飛躍",
+    "message": "小さなジャンプから始めよう。",
+    "image": "assets/guardian-animals/rabbit.webp"
+  },
+  {
+    "id": "bear",
+    "name": "クマ",
+    "meaning": "包容力",
+    "message": "自分にも人にもやさしく。",
+    "image": "assets/guardian-animals/bear.webp"
+  },
+  {
+    "id": "cat",
+    "name": "ネコ",
+    "meaning": "自由",
+    "message": "心地いい場所を選ぼう。",
+    "image": "assets/guardian-animals/cat.webp"
+  },
+  {
+    "id": "dog",
+    "name": "イヌ",
+    "meaning": "信頼",
+    "message": "大切な人に声をかけよう。",
+    "image": "assets/guardian-animals/dog.webp"
+  },
+  {
+    "id": "red-panda",
+    "name": "レッサーパンダ",
+    "meaning": "愛嬌",
+    "message": "自分らしい笑顔を大切に。",
+    "image": "assets/guardian-animals/red-panda.webp"
+  },
+  {
+    "id": "hedgehog",
+    "name": "ハリネズミ",
+    "meaning": "自分のペース",
+    "message": "無理なときは少し距離を取ろう。",
+    "image": "assets/guardian-animals/hedgehog.webp"
+  },
+  {
+    "id": "squirrel",
+    "name": "リス",
+    "meaning": "準備",
+    "message": "小さな備えを積み重ねよう。",
+    "image": "assets/guardian-animals/squirrel.webp"
+  },
+  {
+    "id": "elephant",
+    "name": "ゾウ",
+    "meaning": "思いやり",
+    "message": "ゆっくりと確かな一歩を。",
+    "image": "assets/guardian-animals/elephant.webp"
+  },
+  {
+    "id": "giraffe",
+    "name": "キリン",
+    "meaning": "広い視野",
+    "message": "少し遠くを見渡してみよう。",
+    "image": "assets/guardian-animals/giraffe.webp"
+  },
+  {
+    "id": "koala",
+    "name": "コアラ",
+    "meaning": "休息",
+    "message": "休む日も必要な一日。",
+    "image": "assets/guardian-animals/koala.webp"
+  },
+  {
+    "id": "panda",
+    "name": "パンダ",
+    "meaning": "親しみ",
+    "message": "好きなことを楽しもう。",
+    "image": "assets/guardian-animals/panda.webp"
+  },
+  {
+    "id": "sheep",
+    "name": "ヒツジ",
+    "meaning": "調和",
+    "message": "穏やかな言葉を選ぼう。",
+    "image": "assets/guardian-animals/sheep.webp"
+  },
+  {
+    "id": "deer",
+    "name": "シカ",
+    "meaning": "感受性",
+    "message": "小さな変化に気づこう。",
+    "image": "assets/guardian-animals/deer.webp"
+  },
+  {
+    "id": "seal",
+    "name": "アザラシ",
+    "meaning": "柔軟性",
+    "message": "力を抜いて流れに乗ろう。",
+    "image": "assets/guardian-animals/seal.webp"
+  },
+  {
+    "id": "duck",
+    "name": "アヒル",
+    "meaning": "好奇心",
+    "message": "普段と違う道を選んでみよう。",
+    "image": "assets/guardian-animals/duck.webp"
+  }
+]
