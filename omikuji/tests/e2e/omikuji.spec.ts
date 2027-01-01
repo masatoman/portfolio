@@ -104,6 +104,51 @@ test.describe("抽選と結果", () => {
     });
   }
 
+  test("抽選演出中は運勢を一切表示せず、 結果画面で初めて発表する", async ({ page }) => {
+    await forceFortune(page, "daikichi");
+    await page.goto("/");
+    const names = fortunes.map((f) => f.name);
+    const visibleFortune = () =>
+      page.evaluate((ns) => {
+        const text = document.body.innerText;
+        return ns.filter((n) => text.includes(n));
+      }, names);
+    expect(await visibleFortune()).toEqual([]);
+    await page.getByTestId("draw").click();
+    // 演出中 (約 1.3 秒) に何度か確認する
+    for (const wait of [100, 400, 800, 1100]) {
+      await page.waitForTimeout(wait === 100 ? 100 : 300);
+      if (await page.getByTestId("result").count()) break;
+      expect(await visibleFortune(), `${wait}ms`).toEqual([]);
+      await expect(page.locator(".stick")).toBeVisible();
+    }
+    await expect(page.getByTestId("result")).toBeVisible();
+    await expect(page.locator("#fortune-heading")).toHaveText("大吉");
+  });
+
+  test("結果画面では運勢が最初に見え、 保存・共有はその下", async ({ page }) => {
+    await page.goto("/");
+    await draw(page);
+    const heading = page.locator("#fortune-heading");
+    await expect(heading).toBeInViewport();
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+    const h = (await heading.boundingBox())!;
+    for (const id of ["save-bottom", "share-bottom"]) {
+      const b = (await page.getByTestId(id).boundingBox())!;
+      expect(b.y).toBeGreaterThan(h.y + h.height);
+      await expect(page.getByTestId(id)).not.toBeInViewport();
+    }
+    await expect(page.locator(".card")).toHaveCount(1);
+    expect(
+      await page.evaluate(() => {
+        const card = document.querySelector(".card")!;
+        return [...document.querySelectorAll("[data-testid=result] button")].some(
+          (b) => b.compareDocumentPosition(card) & Node.DOCUMENT_POSITION_FOLLOWING,
+        );
+      }),
+    ).toBe(false);
+  });
+
   test("連打しても抽選は 1 回だけ", async ({ page }) => {
     await page.addInitScript(() => {
       const orig = crypto.getRandomValues.bind(crypto);
@@ -256,7 +301,7 @@ test.describe("保存と共有", () => {
   test("縦長 PNG (幅 780px) を保存できる", async ({ page }) => {
     await page.goto("/");
     await draw(page);
-    const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("save-top").click()]);
+    const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("save-bottom").click()]);
     expect(download.suggestedFilename()).toMatch(/^omikuji-\d{4}-[a-z]+\.png$/);
     const buf = readFileSync((await download.path())!);
     expect(buf.subarray(1, 4).toString()).toBe("PNG");
@@ -274,9 +319,15 @@ test.describe("保存と共有", () => {
       const [d] = await Promise.all([page.waitForEvent("download"), page.getByTestId(testId).click()]);
       return readFileSync((await d.path())!);
     };
-    const a = await save("save-top");
-    await page.getByTestId("save-bottom").scrollIntoViewIfNeeded();
-    const b = await save("save-bottom");
+    const a = await save("save-bottom");
+    // 画面の一番上にスクロールした状態で (ボタンを画面内に寄せずに) もう一度保存
+    await page.evaluate(() => window.scrollTo(0, 0));
+    const [d2] = await Promise.all([
+      page.waitForEvent("download"),
+      page.getByTestId("save-bottom").evaluate((el: HTMLButtonElement) => el.click()),
+    ]);
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+    const b = readFileSync((await d2.path())!);
     expect(Buffer.compare(a, b)).toBe(0);
   });
 
@@ -299,7 +350,7 @@ test.describe("保存と共有", () => {
     });
     await page.goto("/");
     await draw(page);
-    await page.getByTestId("share-top").click();
+    await page.getByTestId("share-bottom").click();
     await expect
       .poll(() => page.evaluate(() => (window as unknown as { __shared: unknown[] }).__shared.length))
       .toBe(1);
@@ -346,9 +397,9 @@ test.describe("保存と共有", () => {
     });
     await page.goto("/");
     await draw(page);
-    await page.getByTestId("share-top").click();
+    await page.getByTestId("share-bottom").click();
     await expect(page.locator(".status").first()).toContainText("もう一度「共有」を押してください");
-    await page.getByTestId("share-top").click();
+    await page.getByTestId("share-bottom").click();
     await expect(page.locator(".status").first()).toHaveText("");
   });
 });
@@ -360,7 +411,7 @@ test.describe("失敗時", () => {
     await draw(page);
     await expect(page.getByTestId("guardian").locator(".guardian-name")).not.toBeEmpty();
     await expect(page.getByTestId("guardian").locator("img")).toHaveCount(0);
-    const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("save-top").click()]);
+    const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("save-bottom").click()]);
     expect(download.suggestedFilename()).toMatch(/\.png$/);
   });
 
@@ -370,7 +421,7 @@ test.describe("失敗時", () => {
     await page.goto("/");
     await draw(page);
     await expect(page.locator("html")).not.toHaveClass(/fonts-ready/);
-    const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("save-top").click()]);
+    const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("save-bottom").click()]);
     expect(download.suggestedFilename()).toMatch(/\.png$/);
     expect(errors.filter((e) => !/woff2|Failed to load resource/.test(e))).toEqual([]);
   });

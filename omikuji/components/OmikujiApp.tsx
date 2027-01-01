@@ -203,13 +203,10 @@ export default function OmikujiApp() {
             decoding="async"
             className={`box${wiggle && !drawing ? ` wiggle-${wiggle.level}` : ""}`}
           />
-          {drawing && result && (
-            <>
-              <span className="stick" aria-hidden="true" />
-              <div className="paper" style={{ boxShadow: `inset 0 0 0 6px #fffcf6, inset 0 0 0 8px ${result.fortune.color}` }}>
-                <span className="paper-fortune">{result.fortune.name}</span>
-              </div>
-            </>
+          {drawing && (
+            <span className="stick-slot" aria-hidden="true">
+              <span className="stick" />
+            </span>
           )}
         </div>
         <p className="hint" aria-live="polite">

@@ -38,7 +38,9 @@ export default function ResultView({
   const [imgFailed, setImgFailed] = useState(false);
   const animalSrc = animalImages[result.animal.id];
 
+  // 結果画面は運勢から見せる
   useEffect(() => {
+    window.scrollTo(0, 0);
     headingRef.current?.focus({ preventScroll: true });
   }, []);
 
@@ -146,8 +148,6 @@ export default function ResultView({
       data-testid="result"
       data-fortune={r.fortune.id}
     >
-      {actions("top")}
-      {status(true)}
       <div className="fx">
         <article className="card" aria-labelledby="fortune-heading">
           <div className="card-inner">
@@ -242,7 +242,7 @@ export default function ResultView({
         {animate && <FortuneEffect fortuneId={r.fortune.id} />}
       </div>
       {actions("bottom")}
-      {status(false)}
+      {status(true)}
       <p className="disclaimer">{S.disclaimer}</p>
     </div>
   );

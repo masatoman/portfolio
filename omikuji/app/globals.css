@@ -312,79 +312,60 @@ img {
   height: calc(var(--sprig-w, 44px) / 2);
 }
 
-/* ===== 抽選演出 (transform/opacity のみ) ===== */
+/* ===== 抽選演出 (transform/opacity のみ) =====
+ * 運勢は伏せたまま: 箱を振る → 棒が穴から出る → 全体が消えて結果画面へ。
+ * 棒には文字も運勢の色も付けない (色で結果が分かってしまうため)。 */
 .draw .box {
-  animation: boxFade 0.35s ease 0.3s forwards;
+  animation: wiggle2 0.35s ease-in-out;
+}
+.draw .stage {
+  transform-origin: 50% 100%;
+  animation: stageSettle 0.35s ease-out forwards, stageOut 0.25s ease-in 1.05s forwards;
+}
+/* 穴 (画像の上から 20%) の位置で切り抜き、 棒が穴から出てくるように見せる */
+.stick-slot {
+  position: absolute;
+  z-index: 2;
+  left: calc(50% - 10px);
+  bottom: 80%;
+  width: 20px;
+  height: 32%;
+  overflow: hidden;
+  pointer-events: none;
 }
 .stick {
   position: absolute;
-  left: calc(50% - 6px);
-  top: 18px;
-  width: 12px;
-  height: 64px;
-  border-radius: 4px;
-  background: #d9b98a;
+  left: 3px;
+  bottom: 0;
+  width: 14px;
+  height: 100%;
+  border-radius: 4px 4px 2px 2px;
   border: 2px solid var(--sub);
-  transform: translateY(40px);
-  opacity: 0;
-  animation: stickOut 0.3s ease-out forwards, boxFade 0.35s ease 0.3s forwards;
+  background: linear-gradient(to bottom, #c2604f 0 14%, #e3c79a 14%);
+  transform: translateY(100%);
+  animation: stickOut 0.5s cubic-bezier(0.2, 0.8, 0.3, 1.15) 0.35s forwards;
 }
-.paper {
-  position: absolute;
-  left: calc(50% - 80px);
-  top: 10px;
-  width: 160px;
-  height: 200px;
-  border-radius: 12px;
-  background: var(--paper);
-  border: 2px solid var(--ink);
-  box-shadow: inset 0 0 0 6px var(--paper), inset 0 0 0 8px var(--fortune);
-  display: grid;
-  place-items: center;
-  opacity: 0;
-  transform: translateY(60px) scaleY(0.2);
-  transform-origin: 50% 0;
-  animation: paperRise 0.35s ease-out 0.3s forwards, paperOpen 0.4s ease-out 0.65s forwards;
+.stage .box {
+  z-index: 1;
 }
-.paper-fortune {
-  font-family: var(--font-head);
-  font-size: 56px;
-  line-height: 1;
-  opacity: 0;
-  transform: scale(0.8);
-  animation: fortuneIn 0.25s ease-out 1.05s forwards;
+@keyframes stageSettle {
+  to {
+    transform: scale(0.88);
+  }
 }
 @keyframes stickOut {
   to {
-    opacity: 1;
-    transform: translateY(-28px);
+    transform: translateY(0);
   }
 }
-@keyframes boxFade {
-  to {
-    opacity: 0;
-  }
-}
-@keyframes paperRise {
-  to {
-    opacity: 1;
-    transform: translateY(0) scaleY(0.2);
-  }
-}
-@keyframes paperOpen {
+@keyframes stageOut {
   from {
     opacity: 1;
-    transform: translateY(0) scaleY(0.2);
+    transform: scale(0.88);
   }
   to {
-    opacity: 1;
-    transform: translateY(0) scaleY(1);
-  }
-}
-@keyframes fortuneIn {
-  to {
-    opacity: 1;
-    transform: scale(1);
+    opacity: 0;
+    transform: scale(0.84);
   }
 }
 
@@ -400,6 +381,13 @@ img {
 }
 .actions-bottom {
   grid-template-columns: 1fr 1fr;
+}
+.actions .btn:not(.btn-primary) {
+  min-height: 44px;
+  font-size: 15px;
+  border-width: 1.5px;
+  color: var(--sub);
+  border-color: var(--sub);
 }
 .actions-bottom .btn-again {
   grid-column: 1 / -1;
@@ -453,6 +441,19 @@ img {
   font-size: clamp(64px, 20vw, 80px);
   line-height: 1.2;
   letter-spacing: 0.06em;
+}
+.result:not(.fx-none) .card-fortune {
+  animation: fortunePop 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.3);
+}
+@keyframes fortunePop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 .card-fortune:focus {
   outline: none;
