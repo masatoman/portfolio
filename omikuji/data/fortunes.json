@@ -1,0 +1,51 @@
+[
+  {
+    "id": "daikichi",
+    "name": "大吉",
+    "weight": 15,
+    "color": "#ADC8B2",
+    "reading": "だいきち"
+  },
+  {
+    "id": "chukichi",
+    "name": "中吉",
+    "weight": 20,
+    "color": "#DFD6CA",
+    "reading": "ちゅうきち"
+  },
+  {
+    "id": "shokichi",
+    "name": "小吉",
+    "weight": 20,
+    "color": "#EBC06D",
+    "reading": "しょうきち"
+  },
+  {
+    "id": "kichi",
+    "name": "吉",
+    "weight": 20,
+    "color": "#C2927D",
+    "reading": "きち"
+  },
+  {
+    "id": "suekichi",
+    "name": "末吉",
+    "weight": 15,
+    "color": "#BF7955",
+    "reading": "すえきち"
+  },
+  {
+    "id": "kyo",
+    "name": "凶",
+    "weight": 7,
+    "color": "#A1A9BF",
+    "reading": "きょう"
+  },
+  {
+    "id": "daikyo",
+    "name": "大凶",
+    "weight": 3,
+    "color": "#8D819D",
+    "reading": "だいきょう"
+  }
+]
