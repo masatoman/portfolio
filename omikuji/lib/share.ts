@@ -28,6 +28,33 @@ export async function shareFile(file: File, text: string, url: string): Promise<
   }
 }
 
+/**
+ * 写真アプリに入れる保存方法を使えるか。 Web ページからカメラロールへ直接は書き込めないため、
+ * スマホでは画像だけを共有シートに渡し、 「画像を保存」 (iPhone) / 「写真に保存」 等を選んでもらう。
+ * PC はふつうのダウンロード。
+ */
+export function canSaveToPhotos(file: File): boolean {
+  return (
+    typeof window !== "undefined" &&
+    window.matchMedia("(pointer: coarse)").matches &&
+    canShareFile(file)
+  );
+}
+
+/** 画像だけを共有シートに渡す (文や URL を付けると iPhone で「画像を保存」が出ないことがある) */
+export async function saveViaShareSheet(file: File): Promise<ShareOutcome> {
+  if (!canShareFile(file)) return "unsupported";
+  try {
+    await navigator.share({ files: [file] });
+    return "shared";
+  } catch (err) {
+    const name = (err as DOMException)?.name;
+    if (name === "AbortError") return "cancelled";
+    if (name === "NotAllowedError") return "needs-gesture";
+    throw err;
+  }
+}
+
 export function downloadBlob(blob: Blob, name: string) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");

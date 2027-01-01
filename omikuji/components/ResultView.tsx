@@ -71,13 +71,33 @@ export default function ResultView({
 
   const busy = state.kind === "preparing";
 
+  // スマホで共有シート経由の保存ができる端末だけ、 操作の案内を出す
+  const [photoHint, setPhotoHint] = useState(false);
+  useEffect(() => {
+    void import("@/lib/share").then((m) =>
+      setPhotoHint(m.canSaveToPhotos(new File([new Uint8Array(8)], "check.png", { type: "image/png" }))),
+    );
+  }, []);
+
   const onSave = async () => {
     if (busy) return;
     setState({ kind: "preparing" });
     try {
       const blob = await getBlob();
-      const { downloadBlob, fileName } = await import("@/lib/share");
-      downloadBlob(blob, fileName(result.year, result.fortune.id));
+      const share = await import("@/lib/share");
+      const name = share.fileName(result.year, result.fortune.id);
+      const file = new File([blob], name, { type: "image/png" });
+      if (share.canSaveToPhotos(file)) {
+        // スマホ: 共有シートの「画像を保存」で写真アプリへ
+        const outcome = await share.saveViaShareSheet(file);
+        if (outcome === "needs-gesture") setState({ kind: "message", text: S.savePrompt });
+        else if (outcome === "unsupported") {
+          share.downloadBlob(blob, name);
+          setState({ kind: "message", text: S.saved });
+        } else setState({ kind: "idle" });
+        return;
+      }
+      share.downloadBlob(blob, name);
       setState({ kind: "message", text: S.saved });
     } catch {
       setState({ kind: "error" });
@@ -242,6 +262,7 @@ export default function ResultView({
         {animate && <FortuneEffect fortuneId={r.fortune.id} />}
       </div>
       {actions("bottom")}
+      {photoHint && <p className="save-hint">{S.saveHint}</p>}
       {status(true)}
       <p className="disclaimer">{S.disclaimer}</p>
     </div>

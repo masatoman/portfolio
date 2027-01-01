@@ -331,6 +331,61 @@ test.describe("保存と共有", () => {
     expect(Buffer.compare(a, b)).toBe(0);
   });
 
+  test("スマホの保存は共有シートに画像だけを渡す (写真アプリに保存できるように)", async ({ page }) => {
+    await page.addInitScript(() => {
+      const w = window as unknown as { __shared: unknown[] };
+      w.__shared = [];
+      Object.defineProperty(navigator, "canShare", { value: () => true, configurable: true });
+      Object.defineProperty(navigator, "share", {
+        value: (data: ShareData) => {
+          w.__shared.push({ keys: Object.keys(data), files: data.files?.map((f) => f.type) });
+          return Promise.resolve();
+        },
+        configurable: true,
+      });
+    });
+    let downloaded = false;
+    page.on("download", () => (downloaded = true));
+    await page.goto("/");
+    await draw(page);
+    await expect(page.locator(".save-hint")).toContainText("画像を保存");
+    await page.getByTestId("save-bottom").click();
+    await expect
+      .poll(() => page.evaluate(() => (window as unknown as { __shared: unknown[] }).__shared.length))
+      .toBe(1);
+    const [shared] = (await page.evaluate(() => (window as unknown as { __shared: unknown[] }).__shared)) as {
+      keys: string[];
+      files: string[];
+    }[];
+    expect(shared.keys).toEqual(["files"]);
+    expect(shared.files).toEqual(["image/png"]);
+    expect(downloaded).toBe(false);
+  });
+
+  test("PC (マウス操作) の保存はふつうのダウンロード", async ({ browser }) => {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, hasTouch: false, isMobile: false });
+    const page = await context.newPage();
+    await page.addInitScript(() => {
+      const w = window as unknown as { __shared: unknown[] };
+      w.__shared = [];
+      Object.defineProperty(navigator, "canShare", { value: () => true, configurable: true });
+      Object.defineProperty(navigator, "share", {
+        value: (data: ShareData) => {
+          w.__shared.push({ keys: Object.keys(data), files: data.files?.map((f) => f.type) });
+          return Promise.resolve();
+        },
+        configurable: true,
+      });
+    });
+    await page.goto("/");
+    await draw(page);
+    await expect(page.locator(".save-hint")).toHaveCount(0);
+    const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("save-bottom").click()]);
+    expect(download.suggestedFilename()).toMatch(/\.png$/);
+    expect(await page.evaluate(() => (window as unknown as { __shared: unknown[] }).__shared.length)).toBe(0);
+    await context.close();
+  });
+
   test("ネイティブ共有: 画像と短い文と URL を渡す", async ({ page }) => {
     await page.addInitScript(() => {
       const w = window as unknown as { __shared: unknown[] };
